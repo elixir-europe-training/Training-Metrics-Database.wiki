@@ -29,3 +29,30 @@
 | Other                                    |
 
 </details>
+
+<details open>
+<summary>What is your employment sector?</summary>
+<br>
+
+| Answer option                  |
+|--------------------------------|
+| Academia/ Research Institution |
+| Industry                       |
+| Non-Profit Organisation        |
+| Healthcare                     |
+| Other                          |
+
+</details>
+
+<details open>
+<summary>What is your country of employment?</summary>
+<br>
+
+| Answer option         | Explanation                            |
+|-----------------------|----------------------------------------|
+| country of employment | To see a list of countries click here  |
+
+</details>
+
+
+What is your gender?
