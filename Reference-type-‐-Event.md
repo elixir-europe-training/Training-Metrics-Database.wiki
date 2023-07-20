@@ -1,4 +1,3 @@
-# Reference type Event
 <details>
 <summary>Event type</summary>
 
@@ -155,5 +154,50 @@ event that was made specifically for one of the other Platforms (requested by, n
 | Compute          | Compute           |
 | Data             | Data              |
 | NA               | Not Applicable    |
+
+</details>
+
+<details>
+<summary>ELIXIR Communities involved</summary>
+event that was made specifically for one of the Communities (requested by, need identified by/with/for them) or organized with one of the Communities (or by one of them). If more than one Community is involved, separate each Community by ','
+
+| Answer option       | Explanation          |
+|---------------------|----------------------|
+| Human Data          | Human Data           |
+| Marine Metagenomics | Marine Metagenomics  |
+| Rare Diseases       | Rare Diseases        |
+| Plant Sciences      | Plant Sciences       |
+| Proteomics          | Proteomics           |
+| Metabolomics        | Metabolomics         |
+| Galaxy              | Galaxy               |
+| NA                  | Not Applicable       |
+
+</details>
+
+<details>
+<summary>Number of participants</summary>
+
+| Answer option | Explanation                                    |
+|---------------|------------------------------------------------|
+| integer       | number of individuals that attended the event  |
+
+</details>
+
+<details>
+<summary>Number of trainers/ facilitators</summary>
+
+| Answer option | Explanation                                                                                                     |
+|---------------|-----------------------------------------------------------------------------------------------------------------|
+| integer       | If training event - number of trainers, if a knowledge exchange workshop or hackathon - number of facilitators  |
+
+</details>
+
+<details>
+<summary>Url to event page/ agenda</summary>
+
+| Answer option | Explanation                                                                                                                                                                                                                                                                      |
+|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| url           | url link to the event page/agenda, please include https://www. or http://www   Please do not link to editable versions of a document (e.g. google  docs with 'anyone with the link can edit' enabled) as the link will be  viewable on the open access version of the database.  |
+
 
 </details>
