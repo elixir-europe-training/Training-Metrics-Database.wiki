@@ -1,5 +1,6 @@
 <details open>
 <summary>Event type</summary>
+<br>
 
 | Answer option | Explanation   |
 | ------------- | ------------- |
@@ -13,8 +14,9 @@
 
 <details open>
 <summary>Funding</summary>
-
+<br>
 Source/s of funding for the event. if funding obtained from more than one source separate each source by a comma, i.e. ','
+<br><br>
 
 | Answer option  | Explanation |
 | ------------- | ------------- |
@@ -30,7 +32,7 @@ Source/s of funding for the event. if funding obtained from more than one source
 
 <details open>
 <summary>Organising Institution/s</summary>
-
+<br>
 
 | Answer option      | Explanation   |
 |--------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -41,6 +43,7 @@ Source/s of funding for the event. if funding obtained from more than one source
 
 <details open>
 <summary>Location (city, country)</summary>
+<br>
 
 | Answer option  | Explanation |
 | ------------- | ------------- |
@@ -51,6 +54,7 @@ Source/s of funding for the event. if funding obtained from more than one source
 
 <details open>
 <summary>Title</summary>
+<br>
 
 | Answer option  | Explanation |
 | ------------- | ------------- |
@@ -60,8 +64,10 @@ Source/s of funding for the event. if funding obtained from more than one source
 
 <details open>
 <summary>ELIXIR Node</summary>
+<br>
 
 ELIXIR Node to which the organising institution/s is affiliated. if organised by more than one Node, separate each Node by ','
+<br><br>
 
 | Answer option   | Explanation     |
 |-----------------|-----------------|
@@ -92,6 +98,7 @@ ELIXIR Node to which the organising institution/s is affiliated. if organised by
 
 <details open>
 <summary>Start Date and End Date</summary>
+<br>
 
 | Answer option | Explanation        |
 |---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -103,8 +110,9 @@ ELIXIR Node to which the organising institution/s is affiliated. if organised by
 
 <details open>
 <summary>Target audience</summary>
-
+<br>
 target audience of the event (denoted by employment sector). If more than one audience is targeted, separate each audience by ','
+<br><br>
 
 | Answer option                  | Explanation                     |
 |--------------------------------|---------------------------------|
@@ -117,7 +125,9 @@ target audience of the event (denoted by employment sector). If more than one au
 
 <details open>
 <summary>Additional ELIXIR Platforms involved</summary>
+<br>
 event that was made specifically for one of the other Platforms (requested by, need identified by/with/for them) or organized with one of Platforms (or by one of them). If more than one Platform is involved, separate each Platform by ','
+<br><br>
 
 | Answer option    | Explanation       |
 |------------------|-------------------|
@@ -131,7 +141,9 @@ event that was made specifically for one of the other Platforms (requested by, n
 
 <details open>
 <summary>ELIXIR Communities involved</summary>
+<br>
 event that was made specifically for one of the Communities (requested by, need identified by/with/for them) or organized with one of the Communities (or by one of them). If more than one Community is involved, separate each Community by ','
+<br><br>
 
 | Answer option       | Explanation          |
 |---------------------|----------------------|
@@ -148,6 +160,7 @@ event that was made specifically for one of the Communities (requested by, need 
 
 <details open>
 <summary>Number of participants</summary>
+<br>
 
 | Answer option | Explanation                                    |
 |---------------|------------------------------------------------|
@@ -157,6 +170,7 @@ event that was made specifically for one of the Communities (requested by, need 
 
 <details open>
 <summary>Number of trainers/ facilitators</summary>
+<br>
 
 | Answer option | Explanation                                                                                                     |
 |---------------|-----------------------------------------------------------------------------------------------------------------|
@@ -166,6 +180,7 @@ event that was made specifically for one of the Communities (requested by, need 
 
 <details open>
 <summary>Url to event page/ agenda</summary>
+<br>
 
 | Answer option | Explanation                                                                                                                                                                                                                                                                      |
 |---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
