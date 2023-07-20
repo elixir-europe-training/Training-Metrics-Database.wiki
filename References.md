@@ -2,7 +2,6 @@
 <details>
 <summary>Event type</summary>
 
-
 | Answer option | Explanation   |
 | ------------- | ------------- |
 | Training - face to face  | event at which training, with learning objectives, takes place - in a physical location  |
@@ -28,4 +27,62 @@ Source/s of funding for the event. if funding obtained from more than one source
 | ELIXIR Platform  | event funded by an ELIXIR platform  |
 | Non-ELIXIR/ Non-EXCELERATE funds  | Non-ELIXIR/ Non-EXCELERATE funds  |
 
+</details>
+
 <details>
+<summary>Organising Institution/s</summary>
+
+
+| Answer option      | Explanation   |
+|--------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Insitution/s name  | The institution/s, affiliated to an ELIXIR Node, that organised the event. if organised by more than one institution separate each institution by a comma i.e. ','.  |
+
+
+</details>
+
+<details>
+<summary>Location (city, country)</summary>
+
+| Answer option  | Explanation |
+| ------------- | ------------- |
+| city, country  | City and country in which the event took place. If the event occurs solely online, fill in 'city, country' with 'Online, Online'. If the event is a blended course (i.e. online but also with one or more physical classrooms), the the 'city, country' should be where the largest class is or where the trainer is. To see a list of countries [click here](https://tmd.elixir-hpc.si/references/list-of-countries)  |
+
+
+</details>
+
+<details>
+<summary>EXCELERATE WP</summary>
+
+EXCELERATE Work Package that organised or coorganised the event (if EXCELERATE funded). For WP11 (Training), the subtasks are also listed. If the event has been organised by more than one Workpackage or WP11 subtask separate each WP or WP11 subtask by ','
+
+| Answer option    | Explanation                                                                              |
+|------------------|------------------------------------------------------------------------------------------|
+| WP11 - eLearning | Work package 11 (Training) - eLearning subtask                                           |
+| WP11 - TeSS      | Work package 11 (Training) - TeSS training portal subtask                                |
+| WP11 - QandI     | Work package 11 (Training) - Quality and Impact subtask                                  |
+| WP11 - TtT       | Work package 11 (Training) - Train the Trainer subtask                                   |
+| WP11 - TtR       | Work package 11 (Training) - Train the Researcher subtask                                |
+| WP11 - TtD       | Work package 11 (Training) - Train the Developer subtask                                 |
+| WP11             | Work package 11 (Training) overall                                                       |
+| WP1              | WP1: Tools Interoperability and Service Registry                                         |
+| WP2              | WP2: Infrastructure for Community-led Benchmarking                                       |
+| WP3              | WP3: Data Resources and Services                                                         |
+| WP4              | WP4: Compute, Data access and Exchange Services                                          |
+| WP5              | WP5: The ELIXIR Interoperability Backbone                                                |
+| WP6              | WP6: Marine Metagenomic Infrastructure as Driver for Research and Industrial Innovation  |
+| WP7              | WP7: Integrating Genomic and Phenotypic Data for Crop and Forest Plants                  |
+| WP8              | WP8: ELIXIR Infrastructure for Rare Disease Research                                     |
+| WP9              | WP9: Secure Archiving, Dissemination and Analysis of Human Access-controlled Data        |
+| WP10             | WP10: ELIXIR Node Capacity Building Programme                                            |
+
+</details>
+
+
+<details>
+<summary>Title</summary>
+
+| Answer option  | Explanation |
+| ------------- | ------------- |
+| free text  | title must appear exactly as it is advertised.  |
+
+</details>
