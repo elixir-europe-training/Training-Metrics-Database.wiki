@@ -54,5 +54,15 @@
 
 </details>
 
+<details open>
+<summary>What is your gender?</summary>
+<br>
 
-What is your gender?
+| Answer option     |
+|-------------------|
+| Male              |
+| Female            |
+| Prefer not to say |
+| Other             |
+
+</details>
