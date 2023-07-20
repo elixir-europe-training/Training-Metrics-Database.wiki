@@ -1,0 +1,31 @@
+<details open>
+<summary>Where did you see the course advertised?</summary>
+<br>
+
+| Answer option          |
+|------------------------|
+| TeSS                   |
+| Host Institute Website |
+| Email                  |
+| Newsletter             |
+| Colleague              |
+| Internet search        |
+| Other                  |
+
+</details>
+
+<details open>
+<summary>What is your career stage?</summary>
+<br>
+
+| Answer option                            |
+|------------------------------------------|
+| Undergraduate student                    |
+| Masters student                          |
+| PhD candidate                            |
+| Postdoctoral researcher                  |
+| Senior scientist/ Principal investigator |
+| Research assistant/ Technician           |
+| Other                                    |
+
+</details>
