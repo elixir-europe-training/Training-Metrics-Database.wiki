@@ -86,3 +86,45 @@ EXCELERATE Work Package that organised or coorganised the event (if EXCELERATE f
 | free text  | title must appear exactly as it is advertised.  |
 
 </details>
+
+<details>
+<summary>ELIXIR Node</summary>
+
+ELIXIR Node to which the organising institution/s is affiliated. if organised by more than one Node, separate each Node by ','
+
+| Answer option   | Explanation     |
+|-----------------|-----------------|
+| ELIXIR-NL       | Netherlands     |
+| ELIXIR-IT       | Italy           |
+| ELIXIR-PT       | Portugal        |
+| ELIXIR-UK       | United Kingdom  |
+| ELIXIR-EMBL-EBI | EMBL-EBI        |
+| ELIXIR-BE       | Belgium         |
+| ELIXIR-FR       | France          |
+| ELIXIR-EE       | Estonia         |
+| ELIXIR-CZ       | Czech Republic  |
+| ELIXIR-CH       | Switzerland     |
+| ELIXIR-DE       | Germany         |
+| ELIXIR-LU       | Luxembourg      |
+| ELIXIR-DK       | Denmark         |
+| ELIXIR-FI       | Finland         |
+| ELIXIR-NO       | Norway          |
+| ELIXIR-SI       | Slovenia        |
+| ELIXIR-ES       | Spain           |
+| ELIXIR-GR       | Greece          |
+| ELIXIR-HU       | Hungary         |
+| ELIXIR-SE       | Sweden          |
+| ELIXIR-IL       | Israel          |
+| ELIXIR-IE       | Ireland         |
+| ELIXIR-Hub      | The ELIXIR Hub  |
+</details>
+
+<details>
+<summary>Start Date and End Date</summary>
+
+| Answer option | Explanation        |
+|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| dd.mm.yyyy    | Start Date: Date on which the event begins                                                                                                                                                                                 |
+| dd.mm.yyyy    | End Data: Date on which the event ends. Important: if the event occurs as part of a wider event (e.g. conference),  then the end date must be that of the Training Platform event and not that of the overall wider event  |
+
+</details>
