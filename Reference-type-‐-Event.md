@@ -1,4 +1,4 @@
-<details>
+<details open>
 <summary>Event type</summary>
 
 | Answer option | Explanation   |
@@ -11,7 +11,7 @@
 
 </details>
 
-<details>
+<details open>
 <summary>Funding</summary>
 
 Source/s of funding for the event. if funding obtained from more than one source separate each source by a comma, i.e. ','
@@ -28,7 +28,7 @@ Source/s of funding for the event. if funding obtained from more than one source
 
 </details>
 
-<details>
+<details open>
 <summary>Organising Institution/s</summary>
 
 
@@ -39,7 +39,7 @@ Source/s of funding for the event. if funding obtained from more than one source
 
 </details>
 
-<details>
+<details open>
 <summary>Location (city, country)</summary>
 
 | Answer option  | Explanation |
@@ -49,7 +49,7 @@ Source/s of funding for the event. if funding obtained from more than one source
 
 </details>
 
-<details>
+<details open>
 <summary>EXCELERATE WP</summary>
 
 EXCELERATE Work Package that organised or coorganised the event (if EXCELERATE funded). For WP11 (Training), the subtasks are also listed. If the event has been organised by more than one Workpackage or WP11 subtask separate each WP or WP11 subtask by ','
@@ -77,7 +77,7 @@ EXCELERATE Work Package that organised or coorganised the event (if EXCELERATE f
 </details>
 
 
-<details>
+<details open>
 <summary>Title</summary>
 
 | Answer option  | Explanation |
@@ -86,7 +86,7 @@ EXCELERATE Work Package that organised or coorganised the event (if EXCELERATE f
 
 </details>
 
-<details>
+<details open>
 <summary>ELIXIR Node</summary>
 
 ELIXIR Node to which the organising institution/s is affiliated. if organised by more than one Node, separate each Node by ','
@@ -118,7 +118,7 @@ ELIXIR Node to which the organising institution/s is affiliated. if organised by
 | ELIXIR-Hub      | The ELIXIR Hub  |
 </details>
 
-<details>
+<details open>
 <summary>Start Date and End Date</summary>
 
 | Answer option | Explanation        |
@@ -129,7 +129,7 @@ ELIXIR Node to which the organising institution/s is affiliated. if organised by
 </details>
 
 
-<details>
+<details open>
 <summary>Target audience</summary>
 
 target audience of the event (denoted by employment sector). If more than one audience is targeted, separate each audience by ','
@@ -143,7 +143,7 @@ target audience of the event (denoted by employment sector). If more than one au
 
 </details>
 
-<details>
+<details open>
 <summary>Additional ELIXIR Platforms involved</summary>
 event that was made specifically for one of the other Platforms (requested by, need identified by/with/for them) or organized with one of Platforms (or by one of them). If more than one Platform is involved, separate each Platform by ','
 
@@ -157,7 +157,7 @@ event that was made specifically for one of the other Platforms (requested by, n
 
 </details>
 
-<details>
+<details open>
 <summary>ELIXIR Communities involved</summary>
 event that was made specifically for one of the Communities (requested by, need identified by/with/for them) or organized with one of the Communities (or by one of them). If more than one Community is involved, separate each Community by ','
 
@@ -174,7 +174,7 @@ event that was made specifically for one of the Communities (requested by, need 
 
 </details>
 
-<details>
+<details open>
 <summary>Number of participants</summary>
 
 | Answer option | Explanation                                    |
@@ -183,7 +183,7 @@ event that was made specifically for one of the Communities (requested by, need 
 
 </details>
 
-<details>
+<details open>
 <summary>Number of trainers/ facilitators</summary>
 
 | Answer option | Explanation                                                                                                     |
@@ -192,7 +192,7 @@ event that was made specifically for one of the Communities (requested by, need 
 
 </details>
 
-<details>
+<details open>
 <summary>Url to event page/ agenda</summary>
 
 | Answer option | Explanation                                                                                                                                                                                                                                                                      |
