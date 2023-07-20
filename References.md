@@ -128,3 +128,32 @@ ELIXIR Node to which the organising institution/s is affiliated. if organised by
 | dd.mm.yyyy    | End Data: Date on which the event ends. Important: if the event occurs as part of a wider event (e.g. conference),  then the end date must be that of the Training Platform event and not that of the overall wider event  |
 
 </details>
+
+
+<details>
+<summary>Target audience</summary>
+
+target audience of the event (denoted by employment sector). If more than one audience is targeted, separate each audience by ','
+
+| Answer option                  | Explanation                     |
+|--------------------------------|---------------------------------|
+| Academia/ Research Institution | Academia/ Research Institution  |
+| Industry                       | Industry                        |
+| Non-Profit Organisation        | Non-Profit Organisation         |
+| Healthcare                     | Healthcare                      |
+
+</details>
+
+<details>
+<summary>Additional ELIXIR Platforms involved</summary>
+event that was made specifically for one of the other Platforms (requested by, need identified by/with/for them) or organized with one of Platforms (or by one of them). If more than one Platform is involved, separate each Platform by ','
+
+| Answer option    | Explanation       |
+|------------------|-------------------|
+| Tools            | Tools             |
+| Interoperability | Interoperability  |
+| Compute          | Compute           |
+| Data             | Data              |
+| NA               | Not Applicable    |
+
+</details>
