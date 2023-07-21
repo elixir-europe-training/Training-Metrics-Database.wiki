@@ -69,7 +69,7 @@
 </details>
 
 <details>
-<summary><s>What part of the training did you enjoy the most? </s></summary>
+<summary><s>What part of the training did you enjoy the most? </s> ⚠️ Removed in Tango </summary>
 <br>
 
 | Answer option |
