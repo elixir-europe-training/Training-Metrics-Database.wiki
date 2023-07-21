@@ -1,7 +1,20 @@
 <details open>
+<summary>Which training event did you take part in?</summary>
+<br>
+Multiple choice question with answer options corresponding to the specified list of training events for which impact metrics (i.e. long term feedback) are being collected. 
+<br><br>
+
+| Answer option    | Explanation                                                   |
+|------------------|---------------------------------------------------------------|
+| training event 1 | including dates e.g. Introduction to R, 26-27 August 2017     |
+| training event 2 | including dates e.g.  Introduction to R, 11-12 December 2017  |
+
+</details>
+
+<details open>
 <summary>How long ago did you attend the training?</summary>
 <br>
-How long ago did the survey respondent attend the training. This is a multiple choice question.
+How long ago did the survey respondent attend the training that they indicated in question 1 of the survey. This is a multiple choice question.
 <br><br>
 
 | Answer option      |
@@ -24,6 +37,18 @@ How long ago did the survey respondent attend the training. This is a multiple c
 | To build on existing knowledge to aid me in my current research/ work |
 | To build on existing knowledge for my own interests                   |
 | Other                                                                 |
+
+</details>
+
+<details open>
+<summary>What was your main reason for attending the training? (Other)</summary>
+<br>
+Free text box for those that selected 'Other' to explain further.
+<br><br>
+
+| Answer option |
+|---------------|
+| free text     |
 
 </details>
 
@@ -70,6 +95,17 @@ How long ago did the survey respondent attend the training. This is a multiple c
 
 </details>
 
+<details open>
+<summary>Do you feel that you are able to explain to others what you learnt in the training? (Other)</summary>
+<br>
+Free text box for those that selected 'Other' to explain further.
+<br><br>
+
+| Answer option |
+|---------------|
+| Free text     |
+
+</details>
 
 <details open>
 <summary>Are you now able to use the tool(s)/ resource(s) covered in the training:</summary>
@@ -84,6 +120,17 @@ How long ago did the survey respondent attend the training. This is a multiple c
 
 </details>
 
+<details open>
+<summary>Are you now able to use the tool(s)/ resource(s) covered in the training: (Other)</summary>
+<br>
+Free text box for those that selected 'Other' to explain further.
+<br><br>
+
+| Answer option |
+|---------------|
+| Free text     |                                                 |
+
+</details>
 
 <details open>
 <summary>How did the training event help with your work? [select all that apply]</summary>
@@ -101,6 +148,17 @@ Multiple select question. each answer option selected should be separated by a c
 | Other                                                                                  |
 </details>
 
+<details open>
+<summary>How did the training event help with your work? (Other)</summary>
+<br>
+Free text box for those that selected 'Other' to explain further.
+<br><br>
+
+| Answer option |
+|---------------|
+| Free text     |
+
+</details>
 
 <details open>
 <summary>Attending the training event led to/ facilitated: [select all that apply]</summary>
@@ -121,6 +179,29 @@ Multiple select question. each answer option selected should be separated by a c
 
 </details>
 
+<details open>
+<summary>Attending the training event led to/ facilitated: (Other)</summary>
+<br>
+Free text box for those that selected 'Other' to explain further.
+<br><br>
+
+| Answer option |
+|---------------|
+| Free text     |
+
+</details>
+
+<details open>
+<summary>Please elaborate on any impact</summary>
+<br>
+further details of the impact.
+<br><br>
+
+| Answer option |
+|---------------|
+| Free text     |
+
+</details>
 
 <details open>
 <summary>How many people have you shared the skills and/or knowledge that you learned during the training, with?</summary>
@@ -139,6 +220,15 @@ further details of the impact.
 
 </details>
 
+<details open>
+<summary>Any other comments?</summary>
+<br>
+
+| Answer option |
+|---------------|
+| Free text     |
+
+</details>
 
 <details open>
 <summary>Would you recommend the training to others?</summary>
