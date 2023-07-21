@@ -42,12 +42,24 @@ Source/s of funding for the event. if funding obtained from more than one source
 </details>
 
 <details open>
-<summary>Location (city, country)</summary>
+<summary>Location city</summary>
 <br>
 
 | Answer option  | Explanation |
 | ------------- | ------------- |
-| city, country  | City and country in which the event took place. If the event occurs solely online, fill in 'city, country' with 'Online, Online'. If the event is a blended course (i.e. online but also with one or more physical classrooms), the the 'city, country' should be where the largest class is or where the trainer is. To see a list of countries [click here](https://tmd.elixir-hpc.si/references/list-of-countries)  |
+| city  | City in which the event took place. If the event occurs solely online, fill in 'city' with 'Online'. If the event is a blended course (i.e. online but also with one or more physical classrooms), the 'city' should be where the largest class is or where the trainer is. To see a list of cities [click here](https://tango.elixir-hpc.si/references/list-of-cities)  |
+
+
+</details>
+
+
+<details open>
+<summary>Location country</summary>
+<br>
+
+| Answer option  | Explanation |
+| ------------- | ------------- |
+| country  | Country in which the event took place. If the event occurs solely online, fill in 'country' with 'Online'. If the event is a blended course (i.e. online but also with one or more physical classrooms), the 'country' should be where the largest class is or where the trainer is. To see a list of countries [click here](https://tango.elixir-hpc.si/references/list-of-countries)  |
 
 
 </details>
