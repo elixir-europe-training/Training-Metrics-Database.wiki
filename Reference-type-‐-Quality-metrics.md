@@ -68,3 +68,13 @@
 | No            |
 </details>
 
+<details>
+<summary><s>What part of the training did you enjoy the most? </s></summary>
+<br>
+
+| Answer option |
+|---------------|
+| free text - mention the part of the training you enjoyed the most    |
+
+</details>
+
