@@ -12,6 +12,13 @@ There is a script to extract data from the old database in the `data_migration` 
 
 ## Maintenance guide
 
+### Django
+* [Release notes](https://docs.djangoproject.com/en/4.2/releases/)
+* [Upgrade Django ](https://docs.djangoproject.com/en/4.2/howto/upgrade-version/)
+
+### Dash
+* [Django Plotly Dash documentation](https://readthedocs.org/projects/django-plotly-dash/)
+
 ## User management guide
 There are three types of users currently supported by Tango
 
