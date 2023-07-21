@@ -15,3 +15,6 @@ There are three types of users currently supported by Tango
 - **Anonymous:** These correspond to all guests visiting Tango
 
 ## Data model overview
+- Questions with free text answers were removed
+- Created and Modified fields were put on top of each table
+- Obsolete questions were removed
