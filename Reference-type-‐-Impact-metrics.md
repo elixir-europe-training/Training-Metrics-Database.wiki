@@ -40,8 +40,8 @@ How long ago did the survey respondent attend the training that they indicated i
 
 </details>
 
-<s><details open>
-<summary>What was your main reason for attending the training? (Other)</summary>
+<details>
+<summary><s>What was your main reason for attending the training? (Other)</s></summary>
 <br>
 Free text box for those that selected 'Other' to explain further.
 <br><br>
@@ -50,7 +50,7 @@ Free text box for those that selected 'Other' to explain further.
 |---------------|
 | free text     |
 
-</details></s>
+</details>
 
 
 <details open>
@@ -95,8 +95,8 @@ Free text box for those that selected 'Other' to explain further.
 
 </details>
 
-<s><details open>
-<summary>Do you feel that you are able to explain to others what you learnt in the training? (Other)</summary>
+<details>
+<summary><s>Do you feel that you are able to explain to others what you learnt in the training? (Other)</s></summary>
 <br>
 Free text box for those that selected 'Other' to explain further.
 <br><br>
@@ -105,7 +105,7 @@ Free text box for those that selected 'Other' to explain further.
 |---------------|
 | Free text     |
 
-</details></s>
+</details>
 
 <details open>
 <summary>Are you now able to use the tool(s)/ resource(s) covered in the training:</summary>
@@ -120,8 +120,8 @@ Free text box for those that selected 'Other' to explain further.
 
 </details>
 
-<s><details open>
-<summary>Are you now able to use the tool(s)/ resource(s) covered in the training: (Other)</summary>
+<details>
+<summary><s>Are you now able to use the tool(s)/ resource(s) covered in the training: (Other)</s></summary>
 <br>
 Free text box for those that selected 'Other' to explain further.
 <br><br>
@@ -130,7 +130,7 @@ Free text box for those that selected 'Other' to explain further.
 |---------------|
 | Free text     |                                                 |
 
-</details></s>
+</details>
 
 <details open>
 <summary>How did the training event help with your work? [select all that apply]</summary>
@@ -148,8 +148,8 @@ Multiple select question. each answer option selected should be separated by a c
 | Other                                                                                  |
 </details>
 
-<s><details open>
-<summary>How did the training event help with your work? (Other)</summary>
+<details>
+<summary><s>How did the training event help with your work? (Other)</s></summary>
 <br>
 Free text box for those that selected 'Other' to explain further.
 <br><br>
@@ -158,7 +158,7 @@ Free text box for those that selected 'Other' to explain further.
 |---------------|
 | Free text     |
 
-</details></s>
+</details>
 
 <details open>
 <summary>Attending the training event led to/ facilitated: [select all that apply]</summary>
@@ -179,8 +179,8 @@ Multiple select question. each answer option selected should be separated by a c
 
 </details>
 
-<s><details open>
-<summary>Attending the training event led to/ facilitated: (Other)</summary>
+<details>
+<summary><s>Attending the training event led to/ facilitated: (Other)</s></summary>
 <br>
 Free text box for those that selected 'Other' to explain further.
 <br><br>
@@ -191,8 +191,8 @@ Free text box for those that selected 'Other' to explain further.
 
 </details>
 
-<details open>
-<summary>Please elaborate on any impact</summary>
+<details>
+<summary><s>Please elaborate on any impact</s></summary>
 <br>
 further details of the impact.
 <br><br>
@@ -201,7 +201,7 @@ further details of the impact.
 |---------------|
 | Free text     |
 
-</details></s>
+</details>
 
 <details open>
 <summary>How many people have you shared the skills and/or knowledge that you learned during the training, with?</summary>
@@ -220,15 +220,15 @@ further details of the impact.
 
 </details>
 
-<s><details open>
-<summary>Any other comments?</summary>
+<details>
+<summary><s>Any other comments?</s></summary>
 <br>
 
 | Answer option |
 |---------------|
 | Free text     |
 
-</details></s>
+</details>
 
 <details open>
 <summary>Would you recommend the training to others?</summary>
