@@ -22,4 +22,4 @@ There are three types of users currently supported by Tango
 ## Data model overview
 - Questions with free text answers were removed
 - Created and Modified fields were put on top of each table
-- Obsolete questions were removed
+- Obsolete questions (Excelerate WP related, for instance) were removed
