@@ -78,3 +78,32 @@
 
 </details>
 
+<details>
+<summary><s>What part of the training did you enjoy the least? </s></summary>
+<br>
+
+| Answer option |
+|---------------|
+| free text - mention the part of the training you enjoyed the least |
+
+</details>
+
+<details>
+<summary><s>What other topics would you like to see covered in the future?  </s></summary>
+<br>
+
+| Answer option |
+|---------------|
+| free text |
+
+</details>
+
+<details>
+<summary><s>Any other comments?  </s></summary>
+<br>
+
+| Answer option |
+|---------------|
+| free text |
+
+</details>
