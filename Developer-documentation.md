@@ -16,7 +16,7 @@ There is a script to extract data from the old database in `data_migration`, tho
 ### Users
 There are three types of users currently supported by Tango
 
-- **Administrators/maintainers:** They have the responsibility of statically defining the users' accounts as pairs of usernames and passwords. Currently, this must be implemented manually by the administrator (e.g. through a script) and it is planned to stay this way until external authentication mechanisms are implemented.
+- **Administrators/maintainers:** They have the responsibility of statically defining the users' accounts as pairs of usernames and passwords. Currently, this must be implemented manually by the administrator (e.g. through a script) and it is planned to stay this way until external authentication mechanisms are implemented, as discussed in https://github.com/elixir-europe-training/ELIXIR-TrP-Training-Metrics-Database-Tango/issues/13
 - **Users:** These are the user accounts that are created for each ELIXIR Node, by the administrator.
 - **Anonymous:** These correspond to all guests visiting Tango
 
