@@ -10,7 +10,7 @@ Check out the user documentation:
 
 There is also [[Developer documentation]] available.
 
-### Acronyms - wiki
+### Acronyms
 TrC = Node Training Coordinator<br>
 HoN = Head of Node<br>
 STF = short-term feedback form/questionnaire<br>
