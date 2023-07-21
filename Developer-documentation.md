@@ -1,3 +1,11 @@
+## Deployment guide
+
+1. Log into the machine.
+2. Pull in the latest changes from this repository. This is the time to make any changes to the data files to the `raw-metrics-data` folder.
+3. Set up the environment files `.env` and `postgres/.env` by copying from the `.default` files provided.
+4. Run `docker compose up`. 
+4. Run `docker compose exec tango python manage.py load_data`.
+
 ## Data migration
 
 There is a script to extract data from the old database in `data_migration`, though insertion has to be done manually for now.
