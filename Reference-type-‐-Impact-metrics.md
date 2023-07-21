@@ -1,5 +1,5 @@
 <details>
-<summary><s>Which training event did you take part in?</s></summary> :warning: Removed in Tango
+<summary><s>Which training event did you take part in?</s>⚠️ Removed in Tango</summary>
 <br>
 Multiple choice question with answer options corresponding to the specified list of training events for which impact metrics (i.e. long term feedback) are being collected. 
 <br><br>
@@ -41,7 +41,7 @@ How long ago did the survey respondent attend the training that they indicated i
 </details>
 
 <details>
-<summary><s>What was your main reason for attending the training? (Other)</s></summary> :warning: Removed in Tango
+<summary><s>What was your main reason for attending the training? (Other)</s> :warning: Removed in Tango</summary>
 <br>
 Free text box for those that selected 'Other' to explain further.
 <br><br>
@@ -96,7 +96,7 @@ Free text box for those that selected 'Other' to explain further.
 </details>
 
 <details>
-<summary><s>Do you feel that you are able to explain to others what you learnt in the training? (Other)</s></summary> :warning: Removed in Tango
+<summary><s>Do you feel that you are able to explain to others what you learnt in the training? (Other)</s> :warning: Removed in Tango</summary>
 <br>
 Free text box for those that selected 'Other' to explain further.
 <br><br>
@@ -121,7 +121,7 @@ Free text box for those that selected 'Other' to explain further.
 </details>
 
 <details>
-<summary><s>Are you now able to use the tool(s)/ resource(s) covered in the training: (Other)</s></summary> :warning: Removed in Tango
+<summary><s>Are you now able to use the tool(s)/ resource(s) covered in the training: (Other)</s> :warning: Removed in Tango</summary>
 <br>
 Free text box for those that selected 'Other' to explain further.
 <br><br>
@@ -149,7 +149,7 @@ Multiple select question. each answer option selected should be separated by a c
 </details>
 
 <details>
-<summary><s>How did the training event help with your work? (Other)</s></summary> ⚠️ Removed in Tango
+<summary><s>How did the training event help with your work? (Other)</s> :warning: Removed in Tango</summary>
 <br>
 Free text box for those that selected 'Other' to explain further.
 <br><br>
@@ -180,7 +180,7 @@ Multiple select question. each answer option selected should be separated by a c
 </details>
 
 <details>
-<summary><s>Attending the training event led to/ facilitated: (Other)</s></summary> :warning: Removed in Tango
+<summary><s>Attending the training event led to/ facilitated: (Other)</s> :warning: Removed in Tango</summary>
 <br>
 Free text box for those that selected 'Other' to explain further.
 <br><br>
@@ -192,7 +192,7 @@ Free text box for those that selected 'Other' to explain further.
 </details>
 
 <details>
-<summary><s>Please elaborate on any impact</s></summary> :warning: Removed in Tango
+<summary><s>Please elaborate on any impact</s> :warning: Removed in Tango</summary>
 <br>
 further details of the impact.
 <br><br>
@@ -221,7 +221,7 @@ further details of the impact.
 </details>
 
 <details>
-<summary><s>Any other comments?</s></summary> :warning: Removed in Tango
+<summary><s>Any other comments?</s> :warning: Removed in Tango</summary>
 <br>
 
 | Answer option |
