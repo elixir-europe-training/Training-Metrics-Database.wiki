@@ -40,18 +40,6 @@ How long ago did the survey respondent attend the training that they indicated i
 
 </details>
 
-<details open>
-<summary>What was your main reason for attending the training? (Other)</summary>
-<br>
-Free text box for those that selected 'Other' to explain further.
-<br><br>
-
-| Answer option |
-|---------------|
-| free text     |
-
-</details>
-
 
 <details open>
 <summary>How often did you use the tool(s)/ resource(s), covered in the training, BEFORE attending the training?</summary>
@@ -95,17 +83,6 @@ Free text box for those that selected 'Other' to explain further.
 
 </details>
 
-<details open>
-<summary>Do you feel that you are able to explain to others what you learnt in the training? (Other)</summary>
-<br>
-Free text box for those that selected 'Other' to explain further.
-<br><br>
-
-| Answer option |
-|---------------|
-| Free text     |
-
-</details>
 
 <details open>
 <summary>Are you now able to use the tool(s)/ resource(s) covered in the training:</summary>
@@ -120,17 +97,6 @@ Free text box for those that selected 'Other' to explain further.
 
 </details>
 
-<details open>
-<summary>Are you now able to use the tool(s)/ resource(s) covered in the training: (Other)</summary>
-<br>
-Free text box for those that selected 'Other' to explain further.
-<br><br>
-
-| Answer option |
-|---------------|
-| Free text     |                                                 |
-
-</details>
 
 <details open>
 <summary>How did the training event help with your work? [select all that apply]</summary>
@@ -148,17 +114,6 @@ Multiple select question. each answer option selected should be separated by a c
 | Other                                                                                  |
 </details>
 
-<details open>
-<summary>How did the training event help with your work? (Other)</summary>
-<br>
-Free text box for those that selected 'Other' to explain further.
-<br><br>
-
-| Answer option |
-|---------------|
-| Free text     |
-
-</details>
 
 <details open>
 <summary>Attending the training event led to/ facilitated: [select all that apply]</summary>
@@ -179,29 +134,6 @@ Multiple select question. each answer option selected should be separated by a c
 
 </details>
 
-<details open>
-<summary>Attending the training event led to/ facilitated: (Other)</summary>
-<br>
-Free text box for those that selected 'Other' to explain further.
-<br><br>
-
-| Answer option |
-|---------------|
-| Free text     |
-
-</details>
-
-<details open>
-<summary>Please elaborate on any impact</summary>
-<br>
-further details of the impact.
-<br><br>
-
-| Answer option |
-|---------------|
-| Free text     |
-
-</details>
 
 <details open>
 <summary>How many people have you shared the skills and/or knowledge that you learned during the training, with?</summary>
@@ -220,15 +152,6 @@ further details of the impact.
 
 </details>
 
-<details open>
-<summary>Any other comments?</summary>
-<br>
-
-| Answer option |
-|---------------|
-| Free text     |
-
-</details>
 
 <details open>
 <summary>Would you recommend the training to others?</summary>
