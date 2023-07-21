@@ -13,7 +13,7 @@ There is a script to extract data from the old database in the `data_migration` 
 ## Maintenance guide
 
 This project aims to use few dependencies to reduce the maintenance overhead.
-a
+
 **Django**
 
 * [Release notes](https://docs.djangoproject.com/en/4.2/releases/)
