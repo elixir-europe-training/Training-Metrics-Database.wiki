@@ -200,3 +200,31 @@ event that was made specifically for one of the Communities (requested by, need 
 
 
 </details>
+
+<details>
+<summary><s>EXCELERATE WP</s></summary>
+<br>
+EXCELERATE Work Package that organised or coorganised the event (if EXCELERATE funded). For WP11 (Training), the subtasks are also listed. If the event has been organised by more than one Workpackage or WP11 subtask separate each WP or WP11 subtask by ','
+<br><br>
+
+| Answer option    | Explanation                                                                              |
+|------------------|------------------------------------------------------------------------------------------|
+| WP11 - eLearning | Work package 11 (Training) - eLearning subtask                                           |
+| WP11 - TeSS      | Work package 11 (Training) - TeSS training portal subtask                                |
+| WP11 - QandI     | Work package 11 (Training) - Quality and Impact subtask                                  |
+| WP11 - TtT       | Work package 11 (Training) - Train the Trainer subtask                                   |
+| WP11 - TtR       | Work package 11 (Training) - Train the Researcher subtask                                |
+| WP11 - TtD       | Work package 11 (Training) - Train the Developer subtask                                 |
+| WP11             | Work package 11 (Training) overall                                                       |
+| WP1              | WP1: Tools Interoperability and Service Registry                                         |
+| WP2              | WP2: Infrastructure for Community-led Benchmarking                                       |
+| WP3              | WP3: Data Resources and Services                                                         |
+| WP4              | WP4: Compute, Data access and Exchange Services                                          |
+| WP5              | WP5: The ELIXIR Interoperability Backbone                                                |
+| WP6              | WP6: Marine Metagenomic Infrastructure as Driver for Research and Industrial Innovation  |
+| WP7              | WP7: Integrating Genomic and Phenotypic Data for Crop and Forest Plants                  |
+| WP8              | WP8: ELIXIR Infrastructure for Rare Disease Research                                     |
+| WP9              | WP9: Secure Archiving, Dissemination and Analysis of Human Access-controlled Data        |
+| WP10             | WP10: ELIXIR Node Capacity Building Programme                                            |
+
+</details>
