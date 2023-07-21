@@ -8,7 +8,7 @@
 
 ## Data migration
 
-There is a script to extract data from the old database in `data_migration`, though insertion has to be done manually for now.
+There is a script to extract data from the old database in the `data_migration` folder, though insertion has to be done manually for now.
 
 ## Maintenance guide
 
