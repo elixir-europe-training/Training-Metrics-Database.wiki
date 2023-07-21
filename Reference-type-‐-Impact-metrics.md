@@ -1,5 +1,5 @@
-<details open>
-<s><summary>Which training event did you take part in?</summary>
+<details>
+<summary><s>Which training event did you take part in?</s></summary>
 <br>
 Multiple choice question with answer options corresponding to the specified list of training events for which impact metrics (i.e. long term feedback) are being collected. 
 <br><br>
@@ -9,7 +9,7 @@ Multiple choice question with answer options corresponding to the specified list
 | training event 1 | including dates e.g. Introduction to R, 26-27 August 2017     |
 | training event 2 | including dates e.g.  Introduction to R, 11-12 December 2017  |
 
-</s></details>
+</details>
 
 <details open>
 <summary>How long ago did you attend the training?</summary>
