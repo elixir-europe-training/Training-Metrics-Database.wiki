@@ -2,6 +2,8 @@
 
 ## Data migration
 
+There is a script to extract data from the old database in `data_migration`, though insertion has to be done manually for now.
+
 ## Maintenance guide
 
 ## User management guide
