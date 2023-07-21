@@ -9,3 +9,9 @@ Check out the user documentation:
 - [Impact](https://github.com/elixir-europe-training/ELIXIR-TrP-Training-Metrics-Database-Tango/wiki/Reference-type-%E2%80%90-Impact-metrics)
 
 There is also [[Developer documentation]] available.
+
+### Acronyms - wiki
+TrC = Node Training Coordinator<br>
+HoN = Head of Node<br>
+STF = short-term feedback form/questionnaire<br>
+LTF = long-term feedback form/questionnaire<br>
