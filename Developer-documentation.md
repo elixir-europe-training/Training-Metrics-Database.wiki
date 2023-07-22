@@ -4,7 +4,7 @@ There is a cron job pulling in the latest changes in the `main` branch each morn
 1. Log into the machine as the correct (non-root) user.
 2. Change directory.
 3. Run `docker compose down --volumes` to bring down the server and erase the database.
-3. Make sure all the data is correct in `raw-tmd-data/real-data`.
+3. Make sure all the data is correct in `raw-tmd-data/real-data` and that `load.py` uses all those files.
 4. Pull in the latest changes from this repository (`main` branch), no login required.
 3. Only once: Set up the environment files `.env` and `postgres/.env` by copying from the `.default` files provided.
 4. Run `docker compose up -d`. 
