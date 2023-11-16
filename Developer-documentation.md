@@ -8,7 +8,7 @@ There is a cron job pulling in the latest changes in the `main` branch each morn
 4. Pull in the latest changes from this repository (`main` branch), no login required.
 3. Only once: set up the environment files in the folder `env/` by copying from the `.default` files provided.
 4. Run `docker compose up -d`. 
-4. Run `docker compose exec tango python manage.py load_data`.
+4. Run `docker compose exec tmd-dj python manage.py load_data`.
 
 ## Data migration
 
