@@ -1,4 +1,4 @@
-Welcome to the TMD-Tango wiki!
+Welcome to the TMD wiki!
 
 ### Check out the user documentation:
 1. [How‐to guide](https://github.com/elixir-europe-training/ELIXIR-TrP-Training-Metrics-Database-Tango/wiki/How%E2%80%90to-guide)
