@@ -2,19 +2,17 @@ This guide is intended to assist ELIXIR Training Coordinators in navigating and 
 
 # Section A - Upload Data
 
-## Add information about a single training event via an online form
-* Click on ‘Add data’ button on top right of screen.
-* Click on ‘Add an event’ under the ‘Event’ subheader.
-* Fill in the fields with information pertaining to your training event and click ‘save’ at the bottom of the page.
-* Please note that fields marked with a star (*) are mandatory to create the event.
-* An event will be marked as ‘incomplete’ on Dashboard, in the ‘Event details upload status’ column,  until all the fields are filled in. Once all field are filled in, the event record will be marked as complete with a ‘tick’ symbol in the ‘Event details upload status’ column on your Dashboard.
+## Prepare metrics files
+* Download csv templates for the metrics you want to upload [events](), [quality and demographics](), [impact]()
+* See reference pages for allowed values.
+NB! Make sure the delimiter used is comma.
 
-## Upload information about two or more training events at once (bulk upload)
-
-* Click on ‘Add data’ button on top right of screen.
-* Click on ‘Bulk upload events’ under the ‘Event’ subheader.
-* Follow the instructions on the ‘Bulk upload events’ page.
-* Always use the template from the bulk upload interface taking note of the column headers and ensuring that your data matches the column order exactly.
+## Upload event metrics data
+All events are created by uploading a csv file with the data, even if you are only registering a single event.
+* Click on ‘Upload data’ in the top menu.
+* Choose the file you want to upload.
+* Click the green ‘Upload button’.
+* On successful upload, a message with the number of events created will be shown.
 
 ## Upload short term feedback data associated with a training event (demographic and quality metrics)
 ### For Nodes that collect demographic and quality metrics in the same survey:
