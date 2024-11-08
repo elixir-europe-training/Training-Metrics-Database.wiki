@@ -4,7 +4,8 @@ This guide is intended to assist ELIXIR Training Coordinators in navigating and 
 
 ## Prepare metrics files
 * Download csv templates for the metrics you want to upload [events](), [quality and demographics](), [impact]()
-* See reference pages for allowed values.
+* Follow the instructions on the reference pages for each type of metric.
+
 NB! Make sure the delimiter used is comma.
 
 ## Upload event metrics data
