@@ -28,11 +28,11 @@ Node admin:
 **When creating ELIXIR questions (ELIXIR supersets will be controlled by superuser and shows up in all nodes’ panels. The view and upload options are controlled by how the supersets are designed)**
 1. Go to admin panel
 2. Click create new Question and create all your questions (make sure that node is empty, but user can be set to admin)
-3. Click create new QuestionSet and add all your questions to the set (make sure that node is empty, but user can be set to admin)
-  a. To mimic the old setup, create:
-    i. Quality metrics
-    ii. Demographic metrics
-    iii. Impact metrics
+3. Click create new QuestionSet and add all your questions to the set (make sure that node is empty, but user can be set to admin)  
+  a. To mimic the old setup, create:  
+    i. Quality metrics  
+    ii. Demographic metrics  
+    iii. Impact metrics  
 4. Click create new SuperSet and all your sets (make sure that node is empty, but user can be set to admin)
   a. Add set Quality metrics to superset Quality
   b. Add set Impact to superset Impact
