@@ -1,21 +1,5 @@
 # Rudimentary documentation of how to set up and work with TMD with new datamodel
 
-Superuser:
-1.	Log in as superuser
-2.	Create new user and assign to node
-3.	Update node membership on users
-
-1.	Make sure permissions are correct on questions etc
-2.	Create sets and superset
-3.	Update ELIXIR questions
-
-Node admin:
-1.	Create node specific question set and new superset
-2.	Import event from TeSS and upload data
-3.	Decide which supersets to view and upload
-4.	Look at statistics
-
-
 ## Superuser
 **When creating new user:**
 1. Go to admin panel
