@@ -84,7 +84,7 @@ You will only be able to edit and/or delete information for events for which you
 ## Metrics reports
 * Click on the tab corresponding to the metrics you want a report on.
 * Use the 'Node Only' switch if this is what you want.
-* Click on the 'Export' button above the tables if you need a csv export of the data.
+* Click on the 'Export' buttons above the tables if you need csv exports of their data.
 
 # Section E - Browser compatibility
 
