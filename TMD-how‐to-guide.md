@@ -11,35 +11,25 @@ NB! Make sure the delimiter used is comma.
 ## Upload event metrics data
 All events are created by uploading a csv file with the data, even if you are only registering a single event.
 * Click on ‘Upload data’ in the top menu.
-* Choose the file you want to upload.
-* Click the green ‘Upload button’.
+* Choose the file you want to upload in the Events section.
+* Click the dark green ‘Upload’ button.
 * On successful upload, a message with the number of events created will be shown.
 
 ## Upload short term feedback data associated with a training event (demographic and quality metrics)
-### For Nodes that collect demographic and quality metrics in the same survey:
-* Click on ‘Add data’ button on top right of screen.
-* Click on ‘Bulk upload - Demographic and Quality metrics (Short-term feedback)’ under ‘Demographic and quality metrics’ subheading.
-* Follow the instructions on the ‘Demographic and Quality metrics’ page.
-
-### For Nodes that collect demographic and quality metrics separately (e.g. demographics metrics are collected in a registration form and the quality metrics are collected in an end-of-training event feedback survey):
-1. For Demographic data upload:
-* Click on ‘Add data’ button on top right of screen.
-* Click on ‘Bulk upload - Demographic metrics (Short-term feedback)’ under ‘Demographic metrics’ subheading.
-* Follow the instructions on the ‘Demographic metrics’ page.
-
-2. For Quality data upload:
-* Click on ‘Add data’ button on top right of screen.
-* Click on ‘Bulk upload - Quality metrics (Short-term feedback)’ under ‘Quality metrics’ subheading.
-* Follow the instructions on the ‘Quality metrics’ page.
+* Click on ‘Browse events’ in the top menu.
+* Click on ‘Upload metrics’ in the second column of the table at the row corresponding to the event you want to upload metrics for.
+* Choose the file you want to upload in the Demographic and quality metrics section.
+* Click the dark green ‘Upload’ button.
 
 ## Uploading more short term feedback data to events that already have feedback data associated with them
 
 Upload additional short term feedback data in the same way as outlined in Section A, point 3 above. Any newly uploaded data will be added to the dataset of feedback responses for that event. Newly added data will not override data that is already associated with the event. If you would like to know how to delete data, see ‘SECTION C’ below.
 
 ## Uploading long term feedback data (impact metrics)
-* Click on ‘Add data’ button on top right of screen.
-* Click on ‘Upload bulk impact metrics' under 'Impact metrics' subheading.
-* Follow the instructions on the ‘Impact metrics’ page.
+* Click on ‘Browse events’ in the top menu.
+* Click on ‘Upload metrics’ in the second column of the table at the row corresponding to the event you want to upload metrics for.
+* Choose the file you want to upload in the Impact metrics section.
+* Click the dark green ‘Upload’ button.
 
 # Section B - Viewing training events and associated data
 ## Via ‘Node Dashboard’
