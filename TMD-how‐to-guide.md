@@ -20,9 +20,9 @@ All events are created by uploading a csv file with the data, even if you are on
 * Click on ‘Upload metrics’ in the second column of the table at the row corresponding to the event you want to upload metrics for.
 * Choose the file you want to upload in the Demographic and quality metrics section.
 * Click the dark green ‘Upload’ button.
+* On successful upload, a message will be shown.
 
 ## Uploading more short term feedback data to events that already have feedback data associated with them
-
 Upload additional short term feedback data in the same way as outlined in Section A, point 3 above. Any newly uploaded data will be added to the dataset of feedback responses for that event. Newly added data will not override data that is already associated with the event. If you would like to know how to delete data, see ‘SECTION C’ below.
 
 ## Uploading long term feedback data (impact metrics)
