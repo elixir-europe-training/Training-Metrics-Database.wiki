@@ -53,11 +53,13 @@ Upload additional short term feedback data in the same way as outlined in Sectio
 
 You will only be able to edit and/or delete information for events for which your Node is the main organiser. A Node is the main organiser for a particular event if that event was created by that particular Node’s account on the Training Metrics Database.
 
-## To edit the event record
+## To edit an event record
 
-* On Dashboard, ‘Node specific info’ view, click on the ‘pencil’ icon in the column labeled ‘Edit/ delete event details’
+* Click on ‘Browse events’ in the top menu.
+* Click on ‘Edit’ in the first column of the table at the row corresponding to the event you want to edit.
+* If you don't find your event easily, you might click on the ‘Node only’ button to reduce the number of events printed on screen.
 * Edit/add relevant details
-* Scroll down and click ‘Save’
+* Scroll down and click ‘Update’
 
 ## To delete an event record
 
@@ -65,14 +67,19 @@ You will only be able to edit and/or delete information for events for which you
 * On Dashboard, ‘Node specific info’ view, click on the ‘dustbin’ icon in the column labeled ‘Edit/ delete event details’
 * You will be asked to confirm whether you would like to delete the event.
    
-##  To delete metric data
+##  To delete metrics data
 
+* Click on ‘Browse events’ in the top menu.
+* Click on ‘Edit’ in the first column of the table at the row corresponding to the event you want to delete metrics for.
+* If you don't find your event easily, you might click on the ‘Node only’ button to reduce the number of events printed on screen.
+* Scroll down and click the ‘Delete...’ button corresponding to the metrics you want to delete (demographic, quality or impact).
 * On Dashboard, ‘Node specific info’ view, click on the dustbin icon in the 'Upload/delete metrics data' column.
 * Click on the data that you would like to delete (i.e. short term feedback (quality and impact metrics) or long term feedback (impact metrics)).
 
 # Section D - Viewing, Creating, and Exporting Reports
 
-* Click on the 'Report' tab in the navigation bar to view and print reports for your Node and for ELIXIR Training overall.
+* Click on the 'All events' tab in the navigation bar to view and print reports for your Node and for ELIXIR Training overall.
+* Click on the 'Export' button above the list of events
 
 # Section E - Browser compatibility
 
