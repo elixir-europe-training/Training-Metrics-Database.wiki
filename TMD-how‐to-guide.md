@@ -22,14 +22,15 @@ All events are created by uploading a csv file with the data, even if you are on
 * Click the dark green ‘Upload’ button.
 * On successful upload, a message will be shown.
 
-## Uploading more short term feedback data to events that already have feedback data associated with them
+## Upload more short term feedback data to events that already have feedback data associated with them
 Upload additional short term feedback data in the same way as outlined in Section A, point 3 above. Any newly uploaded data will be added to the dataset of feedback responses for that event. Newly added data will not override data that is already associated with the event. If you would like to know how to delete data, see ‘SECTION C’ below.
 
-## Uploading long term feedback data (impact metrics)
+## Upload long term feedback data (impact metrics)
 * Click on ‘Browse events’ in the top menu.
 * Click on ‘Upload metrics’ in the second column of the table at the row corresponding to the event you want to upload metrics for.
 * Choose the file you want to upload in the Impact metrics section.
 * Click the dark green ‘Upload’ button.
+* On successful upload, a message will be shown.
 
 # Section B - Viewing training events and associated data
 ## Via ‘Node Dashboard’
@@ -77,9 +78,13 @@ You will only be able to edit and/or delete information for events for which you
 * Click on the data that you would like to delete (i.e. short term feedback (quality and impact metrics) or long term feedback (impact metrics)).
 
 # Section D - Viewing, Creating, and Exporting Reports
-
-* Click on the 'All events' tab in the navigation bar to view and print reports for your Node and for ELIXIR Training overall.
-* Click on the 'Export' button above the list of events
+## Events report
+* Click on the 'All events' tab in the navigation bar to view and print reports for your Node ('Node Only' switch) and for ELIXIR Training overall.
+* Click on the 'Export' button above the list of events if you need a csv export of the data.
+## Metrics reports
+* Click on the tab corresponding to the metrics you want a report on.
+* Use the 'Node Only' switch if this is what you want.
+* Click on the 'Export' button above the tables if you need a csv export of the data.
 
 # Section E - Browser compatibility
 
