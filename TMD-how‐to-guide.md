@@ -5,7 +5,6 @@ This guide is intended to assist ELIXIR Training Coordinators in navigating and 
 ## Prepare metrics files
 * Download csv templates for the metrics you want to upload [events](), [quality and demographics](), [impact]()
 * Follow the instructions on the reference pages for each type of metric.
-* After creating a new event, check its automatically attributed code in the 'Browse events' tab and rename the other metrics files appending the code at the end of the file name separated by '-' (for instance: quality_demographics-9999.csv)
 
 NB! Make sure the delimiter used is comma.
 
@@ -15,6 +14,7 @@ All events are created by uploading a csv file with the data, even if you are on
 * Choose the file you want to upload in the Events section.
 * Click the dark green ‘Upload’ button.
 * On successful upload, a message with the number of events created will be shown.
+* After creating a new event, check its automatically attributed code in the 'Browse events' tab and rename the other metrics files by appending that code at the end of the file name, separated by '-' (for instance: quality_demographics-9999.csv).
 
 ## Upload short term feedback data associated with a training event (demographic and quality metrics)
 * Click on ‘Browse events’ in the top menu.
@@ -34,22 +34,16 @@ Upload additional short term feedback data in the same way as outlined in Sectio
 * On successful upload, a message will be shown.
 
 # Section B - Viewing training events and associated data
-## Via ‘Node Dashboard’
-### Node specific events
+## Via metrics tabs 'Event metrics', 'Demographic metrics', 'Quality metrics' and 'Impact metrics'
+* Click on the desired metrics tab on the navigation menu
+* Explore the metrics through tables and charts that you can filter based on event dates, types and funding, target audience and additional platforms involved
+* You can also restrict to you node events with a dedicated switch 'Node Only'
+* Export events and feedback data using the relevant ‘Export’ buttons.
 
-* Explore the ‘Node specific info’ tab on Dashboard to view events organised or co-organised by your Node (see ‘main organiser’ column for more information regarding the main organiser for a particular event).
-* The ‘summary statistics’ table at the top shows overall statistics for all events that your Node has organised or co-organised.
-* The table below the ‘summary statistics’ table details all events that your Node has organised or co-organised.
-* Click on ‘Expanded view’ to see all information captured about the events. Click on ‘Basic view’ to go back to subset of columns again.
-* Click on ‘Filter and Export’ to filter events based on filters of interest.
-* Export events and feedback data using the relevant ‘export’ buttons. Please note: event information columns that are exported is determined by whether one is on the ‘expanded view’ or ‘basic view’
-    
-### ELIXIR-wide summary
-* Explore the ‘ELIXIR-wide info’ tab on Dashboard to view a summary of all ELIXIR training events.
-   
-##  Via ‘All ELIXIR events’
-* Click on the ‘All ELIXIR events’ page on the navigation bar to view a table containing all ELIXIR Training events.
-* Filter and export events as on Dashboard. Please note: associated feedback data cannot be viewed on ‘All ELIXIR events’.
+##  Via ‘All events’
+* Click on the ‘All events’ tab on the navigation menu to view a table containing all ELIXIR Training events.
+* Filter and export events based on events dates, type and funding, target audience and additional platform involved. Please note: associated feedback data cannot be viewed on ‘All events’.
+* You can also restrict to you node events with a dedicated switch 'Node Only'
 
 # Section C - Editing and Deleting Data
 
