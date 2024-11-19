@@ -3,7 +3,7 @@ This guide is intended to assist ELIXIR Training Coordinators in navigating and 
 # Section A - Upload Data
 
 ## Prepare metrics files
-* Download csv templates for the metrics you want to upload [events](), [quality and demographics](), [impact]()
+* Download csv templates for the metrics you want to upload [events](https://tmd-test.elixir-hpc.si/download-template/event/base), [quality and demographics](https://tmd-test.elixir-hpc.si/download-template/metrics/demographic-quality), [impact](https://tmd-test.elixir-hpc.si/download-template/metrics/impact)
 * Follow the instructions on the reference pages for each type of metric.
 
 NB! Make sure the delimiter used is comma.
