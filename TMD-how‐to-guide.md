@@ -5,6 +5,7 @@ This guide is intended to assist ELIXIR Training Coordinators in navigating and 
 ## Prepare metrics files
 * Download csv templates for the metrics you want to upload [events](), [quality and demographics](), [impact]()
 * Follow the instructions on the reference pages for each type of metric.
+* After creating a new event, check its automatically attributed code in the 'Browse events' tab and rename the other metrics files appending the code at the end of the file name separated by '-' (for instance: quality_demographics-9999.csv)
 
 NB! Make sure the delimiter used is comma.
 
@@ -86,7 +87,4 @@ You will only be able to edit and/or delete information for events for which you
 * Use the 'Node Only' switch if this is what you want.
 * Click on the 'Export' buttons above the tables if you need csv exports of their data.
 
-# Section E - Browser compatibility
-
-* The system works well with Google Chrome and Mozilla FireFox. Event form is not compatible with Safari. 
 
