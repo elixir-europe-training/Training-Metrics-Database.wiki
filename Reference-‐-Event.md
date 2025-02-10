@@ -1,6 +1,4 @@
-<details open>
 General comment: when using a comma within an answer, put the answer between double quotes.
-</details>
 
 <details open>
 <summary>Event type</summary>
