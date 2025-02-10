@@ -36,7 +36,7 @@ Source/s of funding for the event. if funding obtained from more than one source
 
 | Answer option      | Explanation   |
 |--------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Insitution/s name  | The institution/s, affiliated to an ELIXIR Node, that organised the event. if organised by more than one institution separate each institution by a comma i.e. ','.  |
+| Insitution/s ROR ID  | The institution/s, affiliated to an ELIXIR Node, that organised the event. if organised by more than one institution separate each institution by a comma i.e. ','.  |
 
 
 </details>
@@ -114,8 +114,8 @@ ELIXIR Node to which the organising institution/s is affiliated. if organised by
 
 | Answer option | Explanation        |
 |---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| dd-mm-yyyy    | Start Date: Date on which the event begins                                                                                                                                                                                 |
-| dd-mm-yyyy    | End Data: Date on which the event ends. Important: if the event occurs as part of a wider event (e.g. conference),  then the end date must be that of the Training Platform event and not that of the overall wider event  |
+| yyyy-mm-dd    | Start Date: Date on which the event begins                                                                                                                                                                                 |
+| yyyy-mm-dd    | End Data: Date on which the event ends. Important: if the event occurs as part of a wider event (e.g. conference),  then the end date must be that of the Training Platform event and not that of the overall wider event  |
 
 </details>
 
