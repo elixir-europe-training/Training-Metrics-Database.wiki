@@ -114,8 +114,8 @@ ELIXIR Node to which the organising institution/s is affiliated. if organised by
 
 | Answer option | Explanation        |
 |---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| dd.mm.yyyy    | Start Date: Date on which the event begins                                                                                                                                                                                 |
-| dd.mm.yyyy    | End Data: Date on which the event ends. Important: if the event occurs as part of a wider event (e.g. conference),  then the end date must be that of the Training Platform event and not that of the overall wider event  |
+| dd-mm-yyyy    | Start Date: Date on which the event begins                                                                                                                                                                                 |
+| dd-mm-yyyy    | End Data: Date on which the event ends. Important: if the event occurs as part of a wider event (e.g. conference),  then the end date must be that of the Training Platform event and not that of the overall wider event  |
 
 </details>
 
