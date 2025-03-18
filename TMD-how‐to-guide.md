@@ -19,7 +19,7 @@ All events are created by uploading a csv file with the data, even if you are on
 ## Upload short term feedback data associated with a training event (demographic and quality metrics)
 * Click on ‘Browse events’ in the top menu.
 * Click on ‘Upload metrics’ in the second column of the table at the row corresponding to the event you want to upload metrics for.
-* Choose the file you want to upload in the Demographic and quality metrics section.
+* Choose the file you want to upload in the Demographic and quality metrics section. Make sure the file name ends with "-event_code.csv" (see previous section right above)
 * Click the dark green ‘Upload’ button.
 * On successful upload, a message will be shown.
 
@@ -29,7 +29,7 @@ Upload additional short term feedback data in the same way as outlined in Sectio
 ## Upload long term feedback data (impact metrics)
 * Click on ‘Browse events’ in the top menu.
 * Click on ‘Upload metrics’ in the second column of the table at the row corresponding to the event you want to upload metrics for.
-* Choose the file you want to upload in the Impact metrics section.
+* Choose the file you want to upload in the Impact metrics section. Make sure the file name ends with "-event_code.csv" (see Upload event metrics data section)
 * Click the dark green ‘Upload’ button.
 * On successful upload, a message will be shown.
 
