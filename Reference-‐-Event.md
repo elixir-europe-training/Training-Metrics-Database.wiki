@@ -198,7 +198,7 @@ event that was made specifically for one of the Communities (requested by, need 
 
 | Answer option | Explanation                                                                                                                                                                                                                                                                      |
 |---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| url           | url link to the event page/agenda, please include https:// or http://   Please do not link to editable versions of a document (e.g. google  docs with 'anyone with the link can edit' enabled) as the link will be  viewable on the open access version of the database.  |
+| url           | url link to the event page/agenda, please include https:// or http://. Please do not link to editable versions of a document (e.g. google  docs with 'anyone with the link can edit' enabled) as the link will be  viewable on the open access version of the database.  |
 
 
 </details>
