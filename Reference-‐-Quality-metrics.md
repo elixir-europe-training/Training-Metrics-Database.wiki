@@ -7,7 +7,7 @@
 | Frequently (weekly to daily)              |
 | Occasionally (once in a while to monthly) |
 | Never - aware of them, but not used them  |
-| Never - used others.                      |
+| Never - used others                       |
 | Never - unaware of them                   |
 
 </details>
