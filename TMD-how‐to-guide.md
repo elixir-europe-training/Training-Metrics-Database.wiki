@@ -36,14 +36,15 @@ Upload additional short term feedback data in the same way as outlined in Sectio
 # Section B - Viewing training events and associated data
 ## Via metrics tabs 'Event metrics', 'Demographic metrics', 'Quality metrics' and 'Impact metrics'
 * Click on the desired metrics tab on the navigation menu
-* Explore the metrics through tables and charts that you can filter based on event dates, types and funding, target audience and additional platforms involved
-* You can also restrict to you node events with a dedicated switch 'Node Only'
-* Export events and feedback data using the relevant ‘Export’ buttons.
+* Explore the metrics through tables and charts that you can filter based on event dates, types and funding, target audience and additional platforms involved by opening the Event Filters section
+* You can also restrict to you node events with a dedicated switch 'Node Only' in that same Event Filters section
+* You can choose your preferred chart type in that same Event Filters section
+* Download event metrics data as csv using the 'Download event metrics' button at the bottom of the page and individual charts using the relevant 'Download plot as a png' buttons (small camera logo appearing when mousing over a chart).
 
-##  Via ‘All events’
-* Click on the ‘All events’ tab on the navigation menu to view a table containing all ELIXIR Training events.
-* Filter and export events based on events dates, type and funding, target audience and additional platform involved. Please note: associated feedback data cannot be viewed on ‘All events’.
-* You can also restrict to you node events with a dedicated switch 'Node Only'
+##  Via ‘Browse events’
+* Click on the ‘Browse events’ tab on the navigation menu to view a table containing all ELIXIR Training events.
+* Filter and export events based on events dates, type and funding, target audience and additional platform involved by opening the 'Event Filters' section. Please note: associated feedback data cannot be viewed on ‘Browse events’.
+* You can also restrict to you node events with a dedicated switch 'Node Only' in that same 'Event Filters' section
 
 # Section C - Editing and Deleting Data
 
@@ -53,16 +54,18 @@ You will only be able to edit and/or delete information for events for which you
 
 * Click on ‘Browse events’ in the top menu.
 * Click on ‘Edit’ in the first column of the table at the row corresponding to the event you want to edit.
-* If you don't find your event easily, you might click on the ‘Node only’ button to reduce the number of events printed on screen.
+* If you don't find your event easily, you might click on the ‘Node only’ button (by opening the Event Filters section) to reduce the number of events printed on screen.
 * Edit/add relevant details
 * Scroll down and click ‘Update’
 
+<!-- 
 ## To delete an event record
 
 * Please note that any feedback data associated with an event will also be deleted if the event record itself is deleted. Deleting an event and any associated data is an irreversible action.
 * On Dashboard, ‘Node specific info’ view, click on the ‘dustbin’ icon in the column labeled ‘Edit/ delete event details’
 * You will be asked to confirm whether you would like to delete the event.
-   
+ -->
+
 ##  To delete metrics data
 
 * Click on ‘Browse events’ in the top menu.
