@@ -7,7 +7,7 @@
 | Frequently (weekly to daily)              |
 | Occasionally (once in a while to monthly) |
 | Never - aware of them, but not used them  |
-| Never - used other service                |
+| Never - used others.                      |
 | Never - unaware of them                   |
 
 </details>
@@ -94,7 +94,7 @@
 
 | Answer option |
 |---------------|
-| free text |
+| free text.    |
 
 </details>
 
