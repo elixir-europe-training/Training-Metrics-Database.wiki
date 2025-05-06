@@ -10,7 +10,7 @@
 | Newsletter             |
 | Colleague              |
 | Internet search        |
-| Social media           |
+| Social media           | ⚠️ NEW!
 | Other                  |
 
 </details>
@@ -27,7 +27,7 @@
 | Postdoctoral researcher                                 |
 | Senior scientist/ Principal investigator                |
 | Research assistant/ Technician/ Support staff           |
-| Research engineer/ Staff scientist/ Technical scientist |
+| Research engineer/ Staff scientist/ Technical scientist | ⚠️ NEW!
 | Other                                                   |
 
 </details>
@@ -42,7 +42,7 @@
 | Industry                       |
 | Non-Profit Organisation        |
 | Healthcare                     |
-| Unemployed                     |
+| Unemployed                     |  ⚠️ NEW!
 | Other                          |
 
 </details>
@@ -66,7 +66,7 @@
 | Man               |
 | Woman             |
 | Prefer not to say |
-| Non-binary        |
+| Non-binary        |  ⚠️ NEW!
 | Other             |
 
 </details>
