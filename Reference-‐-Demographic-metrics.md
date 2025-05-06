@@ -63,8 +63,8 @@
 
 | Answer option     |
 |-------------------|
-| Male              |
-| Female            |
+| Man               |
+| Woman             |
 | Prefer not to say |
 | Non-binary        |
 | Other             |
