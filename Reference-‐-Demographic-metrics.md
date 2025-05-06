@@ -10,6 +10,7 @@
 | Newsletter             |
 | Colleague              |
 | Internet search        |
+| Social media.          |
 | Other                  |
 
 </details>
@@ -18,15 +19,16 @@
 <summary>What is your career stage?</summary>
 <br>
 
-| Answer option                            |
-|------------------------------------------|
-| Undergraduate student                    |
-| Masters student                          |
-| PhD candidate                            |
-| Postdoctoral researcher                  |
-| Senior scientist/ Principal investigator |
-| Research assistant/ Technician           |
-| Other                                    |
+| Answer option                                           |
+|---------------------------------------------------------|
+| Undergraduate student                                   |
+| Masters student                                         |
+| PhD candidate                                           |
+| Postdoctoral researcher                                 |
+| Senior scientist/ Principal investigator                |
+| Research assistant/ Technician/ Support staff           |
+| Research engineer/ Staff scientist/ Technical scientist |
+| Other                                                   |
 
 </details>
 
@@ -40,17 +42,18 @@
 | Industry                       |
 | Non-Profit Organisation        |
 | Healthcare                     |
+| Unemployed                     |
 | Other                          |
 
 </details>
 
 <details open>
-<summary>What is your country of employment?</summary>
+<summary>What is/are your country/ies of employment/ study?</summary>
 <br>
 
-| Answer option         | Explanation                            |
-|-----------------------|----------------------------------------|
-| country of employment | To see a list of countries click here  |
+| Answer option         | Explanation               |
+|-----------------------|---------------------------|
+| country of employment | List of countries         |
 
 </details>
 
@@ -63,6 +66,7 @@
 | Male              |
 | Female            |
 | Prefer not to say |
+| Non-binary        |
 | Other             |
 
 </details>
