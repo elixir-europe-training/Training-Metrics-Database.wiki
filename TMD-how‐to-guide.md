@@ -4,7 +4,7 @@ This guide is intended to assist ELIXIR Training Coordinators in navigating and 
 
 ## Prepare metrics files
 * Download csv templates for the metrics you want to upload [events](https://tmd.elixir-europe.org/static/data-templates/events-template.csv), [quality and demographics](https://tmd.elixir-europe.org/static/data-templates/metrics-demographic-quality-template.csv), [impact](https://tmd.elixir-europe.org/static/data-templates/metrics-impact-template.csv)
-* Follow the instructions on the reference pages for each type of metric.
+* Follow the instructions on the reference pages for each type of metric: [events](https://github.com/elixir-europe-training/Training-Metrics-Database/wiki/Reference-%E2%80%90-Event).
 
 NB! Make sure the delimiter used is comma.
 
