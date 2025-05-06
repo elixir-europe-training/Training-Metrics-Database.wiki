@@ -10,7 +10,7 @@
 | Newsletter             |
 | Colleague              |
 | Internet search        |
-| Social media           | ⚠️ NEW!
+| Social media           |  ⚠️ NEW!
 | Other                  |
 
 </details>
