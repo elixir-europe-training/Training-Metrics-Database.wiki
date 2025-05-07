@@ -58,11 +58,11 @@ Free text box for those that selected 'Other' to explain further.
 <br>
 
 
-| Answer option                                |
-|----------------------------------------------|
+| Answer option                                ||
+|----------------------------------------------|-|
 | Never - unaware of them                      |
 | Never - aware of them, but had not used them |
-| Never - used others                          |
+| Never - used others                          |  ⚠️ CHANGED!|
 | Occasionally (once in a while to monthly)    |
 | Frequently (weekly to daily)                 |
 
@@ -111,12 +111,12 @@ Free text box for those that selected 'Other' to explain further.
 <summary>Are you now able to use the tool(s)/ resource(s) covered in the training:</summary>
 <br>
 
-| Answer option                                              |
-|------------------------------------------------------------|
+| Answer option                                              ||
+|------------------------------------------------------------|-|
 | Independently                                              |
 | By using training materials/ notes from the training event |
 | With the help of an expert                                 |
-| With the help of AI tools                                  |
+| With the help of AI tools                                  |  ⚠️ NEW!|
 | Other                                                      |
 
 </details>
@@ -139,11 +139,11 @@ Free text box for those that selected 'Other' to explain further.
 Multiple select question. each answer option selected should be separated by a comma
 <br><br>
 
-| Answer option                                                                                               |
-|-------------------------------------------------------------------------------------------------------------|
+| Answer option                                                                                               ||
+|-------------------------------------------------------------------------------------------------------------|-|
 | It improved my ability to handle data                                                                       |
 | It enabled me to complete certain tasks more efficiently                                                    |
-| It improved communication with the person (bioinformatician, statistician, etc.) involved win data analysis |
+| It improved communication with the person (bioinformatician, statistician, etc.) involved win data analysis |  ⚠️ CHANGED!|
 | It has not helped yet but I anticipate a future impact                                                      |
 | It did not help as I do not use the tool(s)/ resource(s) covered in the training event                      |
 | Other                                                                                                       |
@@ -167,15 +167,15 @@ Free text box for those that selected 'Other' to explain further.
 Multiple select question. each answer option selected should be separated by a comma
 <br><br>
 
-| Answer option                                                                     |
-|-----------------------------------------------------------------------------------|
+| Answer option                                                                     ||
+|-----------------------------------------------------------------------------------|-|
 | Useful collaboration(s) with other participants/ trainers from the training event |
 | Publication of my work                                                            |
 | Submission of my dissertation/ thesis for degree purposes                         |
 | Submission of a grant application                                                 |
 | Authoring of software                                                             |
 | Change in career                                                                  |
-| Registration/ attendance to an advanced level event relevant to the training topic|
+| Registration/ attendance to an advanced level event relevant to the training topic|  ⚠️ NEW!|
 | Not applicable                                                                    |
 | Other                                                                             |
 
