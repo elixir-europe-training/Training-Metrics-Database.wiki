@@ -26,7 +26,7 @@
 | PhD candidate                                           |
 | Postdoctoral researcher                                 |
 | Senior scientist/ Principal investigator                |
-| Research assistant/ Technician/ Support staff           |
+| Research assistant/ Technician/ Support staff           | ⚠️ CHANGED!|
 | Research engineer/ Staff scientist/ Technical scientist | ⚠️ NEW!|
 | Other                                                   |
 
@@ -48,7 +48,7 @@
 </details>
 
 <details open>
-<summary>What is/are your country/ies of employment/ study?</summary>
+<summary>What is/are your country/ies of employment/ study?</summary>  ⚠️ CHANGED!
 <br>
 
 | Answer option         | Explanation               |
