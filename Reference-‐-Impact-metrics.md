@@ -1,5 +1,5 @@
 <details>
-<summary><s>Which training event did you take part in?</s>⚠️ Removed in new TMD</summary>
+<summary><s>Which training event did you take part in?</s> :warning: Removed in new TMD</summary>
 <br>
 Multiple choice question with answer options corresponding to the specified list of training events for which impact metrics (i.e. long term feedback) are being collected. 
 <br><br>
@@ -62,7 +62,7 @@ Free text box for those that selected 'Other' to explain further.
 |----------------------------------------------|-|
 | Never - unaware of them                      |
 | Never - aware of them, but had not used them |
-| Never - used others                          |  ⚠️ CHANGED!|
+| Never - used others                          | :warning: CHANGED!|
 | Occasionally (once in a while to monthly)    |
 | Frequently (weekly to daily)                 |
 
@@ -75,7 +75,7 @@ Free text box for those that selected 'Other' to explain further.
 
 | Answer option                             ||
 |-------------------------------------------|-|
-| Never - use others                        |  ⚠️ CHANGED!|
+| Never - use others                        | :warning: CHANGED!|
 | Occasionally (once in a while to monthly) |
 | Frequently (weekly to daily)              |
 
@@ -116,7 +116,7 @@ Free text box for those that selected 'Other' to explain further.
 | Independently                                              |
 | By using training materials/ notes from the training event |
 | With the help of an expert                                 |
-| With the help of AI tools                                  |  ⚠️ NEW!|
+| With the help of AI tools                                  | :warning: NEW!|
 | Other                                                      |
 
 </details>
