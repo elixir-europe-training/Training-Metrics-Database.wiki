@@ -69,7 +69,7 @@
 </details>
 
 <details>
-<summary><s>What part of the training did you enjoy the most? </s> ⚠️ Removed in Tango </summary>
+<summary><s>What part of the training did you enjoy the most? </s> ⚠️ Removed in the new TMD </summary>
 <br>
 
 | Answer option |
@@ -79,7 +79,7 @@
 </details>
 
 <details>
-<summary><s>What part of the training did you enjoy the least? </s>⚠️ Removed in Tango</summary>
+<summary><s>What part of the training did you enjoy the least? </s>⚠️ Removed in the new TMD</summary>
 <br>
 
 | Answer option |
@@ -89,7 +89,7 @@
 </details>
 
 <details>
-<summary><s>What other topics would you like to see covered in the future?  </s>⚠️ Removed in Tango</summary>
+<summary><s>What other topics would you like to see covered in the future?  </s>⚠️ Removed in the new TMD</summary>
 <br>
 
 | Answer option |
@@ -99,7 +99,7 @@
 </details>
 
 <details>
-<summary><s>Any other comments?  </s>⚠️ Removed in Tango</summary>
+<summary><s>Any other comments?  </s>⚠️ Removed in the new TMD</summary>
 <br>
 
 | Answer option |
