@@ -129,7 +129,7 @@ Free text box for those that selected 'Other' to explain further.
 
 | Answer option |
 |---------------|
-| Free text     |                                                 |
+| Free text     |
 
 </details>
 
@@ -142,8 +142,8 @@ Multiple select question. each answer option selected should be separated by a c
 | Answer option                                                                                               ||
 |-------------------------------------------------------------------------------------------------------------|-|
 | It improved my ability to handle data                                                                       |
-| It enabled me to complete certain tasks more efficiently                                                    |  ⚠️ CHANGED!|
-| It improved communication with the person (bioinformatician, statistician, etc.) involved win data analysis |  ⚠️ CHANGED!|
+| It enabled me to complete certain tasks more efficiently                                                    | :warning: CHANGED!|
+| It improved communication with the person (bioinformatician, statistician, etc.) involved win data analysis | :warning: CHANGED!|
 | It has not helped yet but I anticipate a future impact                                                      |
 | It did not help as I do not use the tool(s)/ resource(s) covered in the training event                      |
 | Other                                                                                                       |
@@ -175,7 +175,7 @@ Multiple select question. each answer option selected should be separated by a c
 | Submission of a grant application                                                 |
 | Authoring of software                                                             |
 | Change in career                                                                  |
-| Registration/ attendance to an advanced level event relevant to the training topic|  ⚠️ NEW!|
+| Registration/ attendance to an advanced level event relevant to the training topic| :warning: NEW!|
 | Not applicable                                                                    |
 | Other                                                                             |
 
@@ -206,7 +206,7 @@ further details of the impact.
 </details>
 
 <details open>
-<summary>With how many people have you shared the skills and/or knowledge that you learned during the training?  ⚠️ CHANGED!</summary>
+<summary>With how many people have you shared the skills and/or knowledge that you learned during the training? :warning: CHANGED!</summary>
 <br>
 further details of the impact.
 <br><br>
