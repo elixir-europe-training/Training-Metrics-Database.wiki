@@ -62,7 +62,7 @@ Free text box for those that selected 'Other' to explain further.
 |----------------------------------------------|-|
 | Never - unaware of them                      |
 | Never - aware of them, but had not used them |
-| Never - used others                          | :warning: CHANGED!|
+| Never - used others                          | :warning: CHANGED! |
 | Occasionally (once in a while to monthly)    |
 | Frequently (weekly to daily)                 |
 
@@ -75,7 +75,7 @@ Free text box for those that selected 'Other' to explain further.
 
 | Answer option                             ||
 |-------------------------------------------|-|
-| Never - use others                        | :warning: CHANGED!|
+| Never - use others                        | :warning: CHANGED! |
 | Occasionally (once in a while to monthly) |
 | Frequently (weekly to daily)              |
 
@@ -116,7 +116,7 @@ Free text box for those that selected 'Other' to explain further.
 | Independently                                              |
 | By using training materials/ notes from the training event |
 | With the help of an expert                                 |
-| With the help of AI tools                                  | :warning: NEW!|
+| With the help of AI tools                                  | :warning: NEW! |
 | Other                                                      |
 
 </details>
@@ -139,14 +139,14 @@ Free text box for those that selected 'Other' to explain further.
 Multiple select question. each answer option selected should be separated by a comma
 <br><br>
 
-| Answer option                                                                                               ||
-|-------------------------------------------------------------------------------------------------------------|-|
-| It improved my ability to handle data                                                                       |
-| It enabled me to complete certain tasks more efficiently                                                    | :warning: CHANGED!|
-| It improved communication with the person (bioinformatician, statistician, etc.) involved win data analysis | :warning: CHANGED!|
-| It has not helped yet but I anticipate a future impact                                                      |
-| It did not help as I do not use the tool(s)/ resource(s) covered in the training event                      |
-| Other                                                                                                       |
+| Answer option                                                                                              ||
+|------------------------------------------------------------------------------------------------------------|-|
+| It improved my ability to handle data                                                                      |
+| It enabled me to complete certain tasks more efficiently                                                   | :warning: CHANGED! |
+| It improved communication with the person (bioinformatician, statistician, etc.) involved in data analysis | :warning: CHANGED! |
+| It has not helped yet but I anticipate a future impact                                                     |
+| It did not help as I do not use the tool(s)/ resource(s) covered in the training event                     |
+| Other                                                                                                      |
 </details>
 
 <details>
@@ -175,7 +175,7 @@ Multiple select question. each answer option selected should be separated by a c
 | Submission of a grant application                                                 |
 | Authoring of software                                                             |
 | Change in career                                                                  |
-| Registration/ attendance to an advanced level event relevant to the training topic| :warning: NEW!|
+| Registration/ attendance to an advanced level event relevant to the training topic| :warning: NEW! |
 | Not applicable                                                                    |
 | Other                                                                             |
 
