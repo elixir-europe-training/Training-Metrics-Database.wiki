@@ -204,7 +204,7 @@ event that was made specifically for one of the Communities (requested by, need 
 </details>
 
 <details>
-<summary><s>EXCELERATE WP</s> ⚠️ Removed in Tango </summary>
+<summary><s>EXCELERATE WP</s> ⚠️ Removed in the new TMD </summary>
 <br>
 EXCELERATE Work Package that organised or coorganised the event (if EXCELERATE funded). For WP11 (Training), the subtasks are also listed. If the event has been organised by more than one Workpackage or WP11 subtask separate each WP or WP11 subtask by ','
 <br><br>
