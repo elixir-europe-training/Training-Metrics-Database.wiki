@@ -2,12 +2,12 @@
 <summary>Have you used the tool(s)/resource(s) covered in the course before?</summary>
 <br>
 
-| Answer option                             |
-|-------------------------------------------|
+| Answer option                             ||
+|-------------------------------------------|-|
 | Frequently (weekly to daily)              |
 | Occasionally (once in a while to monthly) |
 | Never - aware of them, but not used them  |
-| Never - used others                       |
+| Never - used others                       |  ⚠️ CHANGED!|
 | Never - unaware of them                   |
 
 </details>
@@ -94,7 +94,7 @@
 
 | Answer option |
 |---------------|
-| free text.    |
+| free text     |
 
 </details>
 
