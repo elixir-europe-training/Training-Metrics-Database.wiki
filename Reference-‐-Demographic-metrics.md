@@ -19,15 +19,15 @@
 <summary>What is your career stage?</summary>
 <br>
 
-| Answer option                                           |
-|---------------------------------------------------------|
+| Answer option                                           ||
+|---------------------------------------------------------|-|
 | Undergraduate student                                   |
 | Masters student                                         |
 | PhD candidate                                           |
 | Postdoctoral researcher                                 |
 | Senior scientist/ Principal investigator                |
 | Research assistant/ Technician/ Support staff           |
-| Research engineer/ Staff scientist/ Technical scientist | ⚠️ NEW!
+| Research engineer/ Staff scientist/ Technical scientist | ⚠️ NEW!|
 | Other                                                   |
 
 </details>
@@ -36,13 +36,13 @@
 <summary>What is your employment sector?</summary>
 <br>
 
-| Answer option                  |
-|--------------------------------|
+| Answer option                  ||
+|--------------------------------|-|
 | Academia/ Research Institution |
 | Industry                       |
 | Non-Profit Organisation        |
 | Healthcare                     |
-| Unemployed                     |  ⚠️ NEW!
+| Unemployed                     |  ⚠️ NEW!|
 | Other                          |
 
 </details>
@@ -61,12 +61,12 @@
 <summary>What is your gender?</summary>
 <br>
 
-| Answer option     |
-|-------------------|
+| Answer option     ||
+|-------------------|-|
 | Man               |
 | Woman             |
 | Prefer not to say |
-| Non-binary        |  ⚠️ NEW!
+| Non-binary        |  ⚠️ NEW!|
 | Other             |
 
 </details>
