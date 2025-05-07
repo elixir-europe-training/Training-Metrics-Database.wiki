@@ -2,15 +2,15 @@
 <summary>Where did you see the course advertised?</summary>
 <br>
 
-| Answer option          |
-|------------------------|
+| Answer option          ||
+|------------------------|-|
 | TeSS                   |
 | Host Institute Website |
 | Email                  |
 | Newsletter             |
 | Colleague              |
 | Internet search        |
-| Social media           |  ⚠️ NEW!
+| Social media           |  ⚠️ NEW!|
 | Other                  |
 
 </details>
