@@ -14,7 +14,7 @@ Multiple choice question with answer options corresponding to the specified list
 <details open>
 <summary>How long ago did you attend the training?</summary>
 <br>
-How long ago did the survey respondent attend the training that they indicated in question 1 of the survey. This is a multiple choice question.
+How long ago did the survey respondent attend the training. This is a multiple choice question.
 <br><br>
 
 | Answer option      |
