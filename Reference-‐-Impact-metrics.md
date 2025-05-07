@@ -139,14 +139,15 @@ Free text box for those that selected 'Other' to explain further.
 Multiple select question. each answer option selected should be separated by a comma
 <br><br>
 
-| Answer option                                                                                              ||
-|------------------------------------------------------------------------------------------------------------|-|
-| It improved my ability to handle data                                                                      |
-| It enabled me to complete certain tasks more efficiently                                                   | :warning: CHANGED! |
-| It improved communication with the person (bioinformatician, statistician, etc.) involved in data analysis | :warning: CHANGED! |
-| It has not helped yet but I anticipate a future impact                                                     |
-| It did not help as I do not use the tool(s)/ resource(s) covered in the training event                     |
-| Other                                                                                                      |
+| Answer option                                                                            ||
+|------------------------------------------------------------------------------------------|-|
+| It improved my ability to handle data                                                    |
+| It enabled me to complete certain tasks more efficiently                                 | :warning: CHANGED! |
+| It improved communication with the person (bioinformatician, statistician, etc.)         |
+| involved in data analysis                                                                | :warning: CHANGED! |
+| It has not helped yet but I anticipate a future impact                                   |
+| It did not help as I do not use the tool(s)/ resource(s) covered in the training event   |
+| Other                                                                                    |
 </details>
 
 <details>
