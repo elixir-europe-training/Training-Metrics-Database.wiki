@@ -48,7 +48,7 @@
 </details>
 
 <details open>
-<summary>What is/are your country/ies of employment/ study?</summary>  ⚠️ CHANGED!
+<summary>What is/are your country/ies of employment/ study?  ⚠️ CHANGED!</summary>
 <br>
 
 | Answer option         | Explanation               |
@@ -63,8 +63,8 @@
 
 | Answer option     ||
 |-------------------|-|
-| Man               |
-| Woman             |
+| Man               |  ⚠️ CHANGED!|
+| Woman             |  ⚠️ CHANGED!|
 | Prefer not to say |
 | Non-binary        |  ⚠️ NEW!|
 | Other             |
