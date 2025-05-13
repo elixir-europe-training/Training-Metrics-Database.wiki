@@ -206,7 +206,7 @@ further details of the impact.
 </details>
 
 <details open>
-<summary>With how many people have you shared the skills and/or knowledge that you learned during the training? :warning: CHANGED!</summary>
+<summary>With how many people have you shared the skills and/ or knowledge that you learned during the training? :warning: CHANGED!</summary>
 <br>
 further details of the impact.
 <br><br>
