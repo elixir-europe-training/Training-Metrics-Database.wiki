@@ -84,4 +84,17 @@ You will only be able to edit and/or delete information for events for which you
 * Use the 'Node Only' switch if this is what you want.
 * Click on the 'Export' buttons above the tables if you need csv exports of their data.
 
+# Section E - Add new questions, question sets and question super sets
+To add questions, question sets and question super sets, you need to access the admin panel of the TMD here: [https://tmd.elixir-europe.org/admin](https://tmd.elixir-europe.org/admin).
+## Add new questions
+To add new questions, choose Questions in the METRICS table and then click the "ADD QUESTION +" button on the top right side of the page, or just click  "+ Add" in the METRICS table on the Questions line
+
+## Add new question sets
+What is a question set? A question set is a set of questions chosen from the existing questions and grouped into a category. It allows you to create your own question sets in case the core ELIXIR question sets do not cover all your needs (for feedback, for instance).
+To add new question sets, choose Question sets in the METRICS table and then click the "ADD QUESTION SET +" button on the top right side of the page, or just click  "+ Add" in the METRICS table on the Question sets line
+
+## Add new question super sets
+What is a question super set? A question super set is a set of question sets chosen from the existing question sets.
+To add new question super sets, choose Question super sets in the METRICS table and then click the "ADD QUESTION SUPER SET +" button on the top right side of the page, or just click  "+ Add" in the METRICS table on the Question super sets line
+
 
