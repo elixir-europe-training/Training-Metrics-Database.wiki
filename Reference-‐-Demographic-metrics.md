@@ -48,7 +48,7 @@
 </details>
 
 <details open>
-<summary>What is/are your country/ies of employment/ study?  ⚠️ CHANGED!</summary>
+<summary>What is/ are your country/ ies of employment/ study?  ⚠️ CHANGED!</summary>
 <br>
 
 | Answer option         | Explanation               |
