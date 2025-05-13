@@ -1,5 +1,5 @@
 <details open>
-<summary>Have you used the tool(s)/resource(s) covered in the course before?</summary>
+<summary>Have you used the tool(s)/ resource(s) covered in the course before?</summary>
 <br>
 
 | Answer option                             ||
@@ -13,7 +13,7 @@
 </details>
 
 <details open>
-<summary>Will you use the tool(s)/resource(s) covered in the course again?</summary>
+<summary>Will you use the tool(s)/ resource(s) covered in the course again?</summary>
 <br>
 
 | Answer option |
