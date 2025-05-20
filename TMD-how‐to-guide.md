@@ -95,6 +95,6 @@ To add new question sets, choose Question sets in the METRICS table and then cli
 
 ## Add new question super sets
 What is a question super set? A question super set is a set of question sets chosen from the existing question sets.
-To add new question super sets, choose Question super sets in the METRICS table and then click the "ADD QUESTION SUPER SET +" button on the top right side of the page, or just click  "+ Add" in the METRICS table on the Question super sets line
+To add new question super sets, choose Question super sets in the METRICS table and then click the "ADD QUESTION SUPER SET +" button on the top right side of the page, or just click  "+ Add" in the METRICS table on the Question super sets line. Once you have added a new super set, you will see it appear as a new tab on the TMD web page. It has the same functionalities as the other metrics tabs (filtering, export...).
 
 
