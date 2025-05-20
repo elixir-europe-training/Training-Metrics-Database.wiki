@@ -1,5 +1,5 @@
 <details open>
-<summary>Have you used the tool(s)/ resource(s) covered in the course before?</summary>
+<summary>Have you used the tool(s)/ resource(s) covered in the course before? (quality-used_resources_before in new template)</summary>
 <br>
 
 | Answer option                             ||
@@ -13,7 +13,7 @@
 </details>
 
 <details open>
-<summary>Will you use the tool(s)/ resource(s) covered in the course again?</summary>
+<summary>Will you use the tool(s)/ resource(s) covered in the course again? (quality-used_resources_future in new template)</summary>
 <br>
 
 | Answer option |
@@ -24,7 +24,7 @@
 </details>
 
 <details open>
-<summary>Would you recommend the course?</summary>
+<summary>Would you recommend the course? (quality-recommend_course in new template)</summary>
 <br>
 
 | Answer option |
@@ -35,7 +35,7 @@
 </details>
 
 <details open>
-<summary>Please tell us your overall rating for the entire course</summary>
+<summary>Please tell us your overall rating for the entire course (quality-course_rating in new template)</summary>
 <br>
 
 | Answer option    |
@@ -48,7 +48,7 @@
 </details>
 
 <details open>
-<summary>The balance of theoretical and practical content was</summary>
+<summary>The balance of theoretical and practical content was (quality-balance in new template)</summary>
 <br>
 
 | Answer option   |
@@ -59,7 +59,7 @@
 </details>
 
 <details open>
-<summary>May we contact you by email in the future for more feeback? </summary>
+<summary>May we contact you by email in the future for more feeback? (quality-email_contact in new template)</summary>
 <br>
 
 | Answer option |
