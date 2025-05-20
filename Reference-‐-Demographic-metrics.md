@@ -1,5 +1,5 @@
 <details open>
-<summary>Where did you see the course advertised?</summary>
+<summary>Where did you see the course advertised? (demographic-heard_from in new template)</summary>
 <br>
 
 | Answer option          ||
@@ -16,7 +16,7 @@
 </details>
 
 <details open>
-<summary>What is your career stage?</summary>
+<summary>What is your career stage? (demographic-career_stage in new template)</summary>
 <br>
 
 | Answer option                                           ||
@@ -33,7 +33,7 @@
 </details>
 
 <details open>
-<summary>What is your employment sector?</summary>
+<summary>What is your employment sector? (demographic-employment_sector in new template))</summary>
 <br>
 
 | Answer option                  ||
@@ -48,7 +48,7 @@
 </details>
 
 <details open>
-<summary>What is/ are your country/ ies of employment/ study?  ⚠️ CHANGED!</summary>
+<summary>What is/ are your country/ ies of employment/ study?  ⚠️ CHANGED! (demographic-employment_country in new template)</summary>
 <br>
 
 | Answer option         | Explanation               |
@@ -58,7 +58,7 @@
 </details>
 
 <details open>
-<summary>What is your gender?</summary>
+<summary>What is your gender? (demographic-gender in new template)</summary>
 <br>
 
 | Answer option     ||
