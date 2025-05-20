@@ -12,7 +12,7 @@ Multiple choice question with answer options corresponding to the specified list
 </details>
 
 <details open>
-<summary>How long ago did you attend the training?</summary>
+<summary>How long ago did you attend the training? (impact-when_attend_training in new template)</summary>
 <br>
 How long ago did the survey respondent attend the training. This is a multiple choice question.
 <br><br>
@@ -26,7 +26,7 @@ How long ago did the survey respondent attend the training. This is a multiple c
 </details>
 
 <details open>
-<summary>What was your main reason for attending the training?</summary>
+<summary>What was your main reason for attending the training? (impact-main_attend_reason in new template)</summary>
 <br>
 
 
@@ -54,7 +54,7 @@ Free text box for those that selected 'Other' to explain further.
 
 
 <details open>
-<summary>How often did you use the tool(s)/ resource(s), covered in the training, BEFORE attending the training?</summary>
+<summary>How often did you use the tool(s)/ resource(s), covered in the training, BEFORE attending the training? (impact-how_often_use_before in new template)</summary>
 <br>
 
 
@@ -69,7 +69,7 @@ Free text box for those that selected 'Other' to explain further.
 </details>
 
 <details open>
-<summary>How often do you use the tool(s)/ resource(s), covered in the training, AFTER having attended the training?</summary>
+<summary>How often do you use the tool(s)/ resource(s), covered in the training, AFTER having attended the training? (impact-how_often_use_after in new template)</summary>
 <br>
 
 
@@ -82,7 +82,7 @@ Free text box for those that selected 'Other' to explain further.
 </details>
 
 <details open>
-<summary>Do you feel that you are able to explain to others what you learnt in the training?</summary>
+<summary>Do you feel that you are able to explain to others what you learnt in the training? (impact-able_to_explain in new template)</summary>
 <br>
 
 
@@ -108,7 +108,7 @@ Free text box for those that selected 'Other' to explain further.
 </details>
 
 <details open>
-<summary>Are you now able to use the tool(s)/ resource(s) covered in the training:</summary>
+<summary>Are you now able to use the tool(s)/ resource(s) covered in the training: (impact-able_use_now in new template)</summary>
 <br>
 
 | Answer option                                              ||
@@ -134,7 +134,7 @@ Free text box for those that selected 'Other' to explain further.
 </details>
 
 <details open>
-<summary>How did the training event help with your work? [select all that apply]</summary>
+<summary>How did the training event help with your work? [select all that apply] (impact-help_work in new template)</summary>
 <br>
 Multiple select question. each answer option selected should be separated by a comma
 <br><br>
@@ -162,7 +162,7 @@ Free text box for those that selected 'Other' to explain further.
 </details>
 
 <details open>
-<summary>Attending the training event led to/ facilitated: [select all that apply]</summary>
+<summary>Attending the training event led to/ facilitated: [select all that apply] (impact-attending_led_to in new template)</summary>
 <br>
 Multiple select question. each answer option selected should be separated by a comma
 <br><br>
@@ -206,7 +206,7 @@ further details of the impact.
 </details>
 
 <details open>
-<summary>With how many people have you shared the skills and/ or knowledge that you learned during the training? :warning: CHANGED!</summary>
+<summary>With how many people have you shared the skills and/ or knowledge that you learned during the training? :warning: CHANGED! (impact-people_share_knowledge in new template)</summary>
 <br>
 further details of the impact.
 <br><br>
@@ -233,7 +233,7 @@ further details of the impact.
 </details>
 
 <details open>
-<summary>Would you recommend the training to others?</summary>
+<summary>Would you recommend the training to others? (impact-recommend_others in new template)</summary>
 <br>
 
 | Answer option       |
