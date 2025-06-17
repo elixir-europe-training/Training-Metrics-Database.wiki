@@ -15,3 +15,6 @@ TrC = Node Training Coordinator<br>
 HoN = Head of Node<br>
 STF = short-term feedback form/questionnaire<br>
 LTF = long-term feedback form/questionnaire<br>
+
+### Citation
+Gurwitz KT, Singh Gaur P, Bellis LJ, Larcombe L, Alloza E, et al. (2020) A framework to assess the quality and impact of bioinformatics training across ELIXIR. PLOS Computational Biology 16(7): e1007976. [https://doi.org/10.1371/journal.pcbi.1007976](https://doi.org/10.1371/journal.pcbi.1007976)
