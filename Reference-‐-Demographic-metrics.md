@@ -10,7 +10,7 @@
 | Newsletter             |
 | Colleague              |
 | Internet search        |
-| Social media           |  {% include callout.html type="note" content="New!" %} |
+| Social media           | ⚠️ NEW! |
 | Other                  |
 
 </details>
