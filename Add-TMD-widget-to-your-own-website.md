@@ -40,3 +40,7 @@ The widget defaults to showing all the data in the TMD unless otherwise specifie
 
 Either questionSets can be set, or questions, not both. In case of both
 being defined, questionSets take precedence.
+
+## Example
+
+You can find an example page how the widget can look like on this page: https://elixir-europe-training.github.io/Training-Metrics-Database-widget/example.html
