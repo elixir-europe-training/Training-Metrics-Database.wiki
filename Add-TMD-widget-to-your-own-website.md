@@ -29,7 +29,7 @@ The following parameters are customizable for the widget:
 
 * questions: A list of question slug ids for displaying. You can find the question slug in the admin panel in the TMD. If defined, questions are displayed in the order they are inputed.
 * questionSets: A list of questionSets for displaying. If defined, all questions in the questionSet will be displayed. questionSets are listed by their slug.
-* dataset: An optional UUID specifying a dataset from which the API will get node specific data.
+* dataset: An optional UUID specifying a dataset from which the API will get node specific data. It needs to be combined with questions or questionSets.
 * chartType: Define what chart type results should be shown in. Valid choices
 are 'pie' and 'bar'. Defaults to 'pie' if not defined.
 * colors: A list of hex colors to be used for plotting. Defaults to ELIXIR colors
@@ -39,5 +39,4 @@ to "https://tmd.elixir-europe.org/metrics"
 The widget defaults to showing all the data in the TMD unless otherwise specified. To only display your node's data, first log into the admin panel of the TMD, and create a dataset, specifying the dates for the data to be extracted. Save the uuid of this dataset, and input it as a parameter for the widget, input field dataset. 
 
 Either questionSets can be set, or questions, not both. In case of both
-being defined, questionSets take precedence. If neither questionSets nor questions
-are defined, all questionSets will be returned.
+being defined, questionSets take precedence.
