@@ -37,14 +37,14 @@ Upload additional short term feedback data in the same way as outlined in Sectio
 ## Via metrics tabs 'Event metrics', 'Demographic metrics', 'Quality metrics' and 'Impact metrics'
 * Click on the desired metrics tab on the navigation menu
 * Explore the metrics through tables and charts that you can filter based on event dates, types and funding, target audience and additional platforms involved by opening the Event Filters section
-* You can also restrict to you node events with a dedicated switch 'Node Only' in that same Event Filters section
+* You can also restrict to your node events with a dedicated switch 'Node Only' in that same Event Filters section
 * You can choose your preferred chart type in that same Event Filters section
 * Download event metrics data as csv using the 'Download event metrics' button at the bottom of the page and individual charts using the relevant 'Download plot as a png' buttons (small camera logo appearing when mousing over a chart).
 
 ##  Via ‘Browse events’
 * Click on the ‘Browse events’ tab on the navigation menu to view a table containing all ELIXIR Training events.
 * Filter and export events based on events dates, type and funding, target audience and additional platform involved by opening the 'Event Filters' section. Please note: associated feedback data cannot be viewed on ‘Browse events’.
-* You can also restrict to you node events with a dedicated switch 'Node Only' in that same 'Event Filters' section
+* You can also restrict to your node events with a dedicated switch 'Node Only' in that same 'Event Filters' section
 
 # Section C - Editing and Deleting Data
 
