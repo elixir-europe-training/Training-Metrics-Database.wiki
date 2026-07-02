@@ -14,7 +14,7 @@ All events are created by uploading a csv file with the data, even if you are on
 * Choose the file you want to upload in the Events section.
 * Click the dark green ‘Upload’ button.
 * On successful upload, a message with the number of events created will be shown.
-* After creating a new event, check its automatically attributed code in the 'Browse events' tab and rename the other metrics files by appending that code at the end of the file name, separated by '-' (for instance: quality_demographics-9999.csv). Alternatively, you can upload metrics for several events with a single file (bulk upload). In that case, make sure the first column (event_id) of your metrics file contains the IDs/codes of the events they refer to, and do. to append any code at the end of the file name.
+* After creating a new event, check its automatically attributed code in the 'Browse events' tab and rename the other metrics files by appending that code at the end of the file name, separated by '-' (for instance: quality_demographics-9999.csv). Alternatively, you can upload metrics for several events with a single file (bulk upload). In that case, make sure the first column (event_id) of your metrics file contains the IDs/codes of the events they refer to, and do not append any code at the end of the file name.
 
 ## Upload short term feedback data associated with a training event (demographic and quality metrics)
 * Click on ‘Browse events’ in the top menu.
