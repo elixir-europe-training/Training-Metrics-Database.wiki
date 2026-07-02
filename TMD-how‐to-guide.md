@@ -14,12 +14,12 @@ All events are created by uploading a csv file with the data, even if you are on
 * Choose the file you want to upload in the Events section.
 * Click the dark green ‘Upload’ button.
 * On successful upload, a message with the number of events created will be shown.
-* After creating a new event, check its automatically attributed code in the 'Browse events' tab and rename the other metrics files by appending that code at the end of the file name, separated by '-' (for instance: quality_demographics-9999.csv).
+* After creating a new event, check its automatically attributed code in the 'Browse events' tab and rename the other metrics files by appending that code at the end of the file name, separated by '-' (for instance: quality_demographics-9999.csv). Alternatively, you can upload metrics for several events with a single file (bulk upload). In that case, make sure the first column (event_id) of your metrics file contains the IDs/codes of the events they refer to, and do. to append any code at the end of the file name.
 
 ## Upload short term feedback data associated with a training event (demographic and quality metrics)
 * Click on ‘Browse events’ in the top menu.
 * Click on ‘Upload metrics’ in the second column of the table at the row corresponding to the event you want to upload metrics for.
-* Choose the file you want to upload in the Demographic and quality metrics section. Make sure the file name ends with "-event_code.csv" (see previous section right above)
+* Choose the file you want to upload in the Demographic and quality metrics section. Make sure the file name ends with "-event_code.csv", unless you are uploading data for several events at once (see previous section right above)
 * Click the dark green ‘Upload’ button.
 * On successful upload, a message will be shown.
 
@@ -29,7 +29,7 @@ Upload additional short term feedback data in the same way as outlined in Sectio
 ## Upload long term feedback data (impact metrics)
 * Click on ‘Browse events’ in the top menu.
 * Click on ‘Upload metrics’ in the second column of the table at the row corresponding to the event you want to upload metrics for.
-* Choose the file you want to upload in the Impact metrics section. Make sure the file name ends with "-event_code.csv" (see Upload event metrics data section)
+* Choose the file you want to upload in the Impact metrics section. Make sure the file name ends with "-event_code.csv", unless you are uploading data for several events at once (see Upload event metrics data section)
 * Click the dark green ‘Upload’ button.
 * On successful upload, a message will be shown.
 
