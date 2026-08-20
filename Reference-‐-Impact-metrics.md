@@ -75,7 +75,7 @@ Free text box for those that selected 'Other' to explain further.
 
 | Answer option                             ||
 |-------------------------------------------|-|
-| Never - use others                        | :warning: CHANGED! |
+| Never - used other service                | :warning: CHANGED! |
 | Occasionally (once in a while to monthly) |
 | Frequently (weekly to daily)              |
 
