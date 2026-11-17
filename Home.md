@@ -1,5 +1,7 @@
 Welcome to the TMD wiki!
 
+If you are a Training Coordinator willing to get credentials to use the TMD, please send an email to olivier_dot_sand_at_cnrs_dot_fr.
+
 ### Check out the user documentation:
 1. [How‐to guide](https://github.com/elixir-europe-training/Training-Metrics-Database/wiki/TMD-how%E2%80%90to-guide)
 2. [Event](https://github.com/elixir-europe-training/Training-Metrics-Database/wiki/Reference-%E2%80%90-Event)
