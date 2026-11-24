@@ -159,16 +159,30 @@ event that was made specifically for one of the other Platforms (requested by, n
 event that was made specifically for one of the Communities (requested by, need identified by/with/for them) or organized with one of the Communities (or by one of them). If more than one Community is involved, separate each Community by ','
 <br><br>
 
-| Answer option       | Explanation          |
-|---------------------|----------------------|
-| Human Data          | Human Data           |
-| Marine Metagenomics | Marine Metagenomics  |
-| Rare Diseases       | Rare Diseases        |
-| Plant Sciences      | Plant Sciences       |
-| Proteomics          | Proteomics           |
-| Metabolomics        | Metabolomics         |
-| Galaxy              | Galaxy               |
-| NA                  | Not Applicable       |
+| Answer option                           | Explanation                             |
+|-----------------------------------------|-----------------------------------------|
+| Human Data                              | Human Data (obsolete)                   |
+| Federated Human Data                    | Federated Human Data                    |
+| Human Copy Number Variation             | Human Copy Number Variation             |
+| Marine Metagenomics                     | Marine Metagenomics (obsolete)          |
+| Microbiome                              | Microbiome                              |
+| Rare Diseases                           | Rare Diseases                           |
+| Plant Sciences                          | Plant Sciences                          |
+| Proteomics                              | Proteomics                              |
+| Metabolomics                            | Metabolomics                            |
+| Galaxy                                  | Galaxy                                  |
+| 3D-BioInfo                              | 3D-BioInfo                              |
+| Biodiversity                            | Biodiversity                            |
+| Cancer Data                             | Cancer Date                             |
+| Domestic Animals Phenome and Genome     | Domestic Animals Phenome and Genome     |
+| Food and Nutrition                      | Food and Nutrition                      |
+| Intrinsically Disordered Proteins (IDP) | Intrinsically Disordered Proteins (IDP) |
+| Microbial Biotechnology                 | Microbial Biotechnology                 |
+| Research Data Management                | Research Data Management                |
+| Single-Cell Omics                       | Single-Cell Omics                       |
+| Systems Biology                         | Systems Biology                         |
+| Toxicology                              | Toxicology                              |
+| NA                                      | Not Applicable                          |
 
 </details>
 
